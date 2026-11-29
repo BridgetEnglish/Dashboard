@@ -20866,6 +20866,21 @@
       "region": "NSW",
       "recurring": false,
       "requirements": "RN2 and above classification"
+    },
+    {
+      "id": 1369,
+      "facility": "Port Macquarie Base Hospital",
+      "title": "Registered Nurse",
+      "ward": "Theatres",
+      "location": "Port Macquarie, NSW",
+      "band": "RN/M2",
+      "fte": 2,
+      "hourlyRate": 16.73,
+      "weeks": 3,
+      "startDate": "07/12/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "MUST have current NSW WWCC"
     }
   ],
   "contacts": [
@@ -21008,7 +21023,17 @@
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "jobCount": 3
+    },
+    {
+      "email": "bree.mclean@health.nsw.gov.au",
+      "name": "Bree McLean",
+      "role": "Admin Officer – DDON Office, Nursing Administration",
+      "org": "Mid North Coast Local Health District",
+      "phone": "02 5524 2102",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "jobCount": 1
     }
   ],
-  "nextId": 1369
+  "nextId": 1370
 }
