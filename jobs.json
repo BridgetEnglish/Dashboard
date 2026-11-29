@@ -20851,6 +20851,21 @@
       "region": "NSW",
       "recurring": false,
       "requirements": "Suitable qualifications and experience as EEN"
+    },
+    {
+      "id": 1368,
+      "facility": "Wollongong Hospital",
+      "title": "Registered Nurse",
+      "ward": "Various",
+      "location": "Wollongong, NSW",
+      "band": "RN/M2",
+      "fte": 9,
+      "hourlyRate": 9.56,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "RN2 and above classification"
     }
   ],
   "contacts": [
@@ -20992,8 +21007,8 @@
       "phone": "",
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
-      "jobCount": 2
+      "jobCount": 3
     }
   ],
-  "nextId": 1368
+  "nextId": 1369
 }
