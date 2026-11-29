@@ -10763,7 +10763,8 @@
       "startDate": "9/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Mental Health"
+      "requirements": "Mental Health",
+      "archived": true
     },
     {
       "id": 716,
@@ -12377,7 +12378,8 @@
       "startDate": "23/11/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Cannulation skills and rural/remote experience mandatory. AHPRA registration, VPD compliance, pertussis vaccination within 10 years, NDIS clearance or Aged Care Check required."
+      "requirements": "Cannulation skills and rural/remote experience mandatory. AHPRA registration, VPD compliance, pertussis vaccination within 10 years, NDIS clearance or Aged Care Check required.",
+      "archived": true
     },
     {
       "id": 820,
