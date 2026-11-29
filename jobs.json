@@ -20727,6 +20727,36 @@
       "region": "NT",
       "recurring": false,
       "requirements": "Min 2-3 years Mental Health crisis assessment experience, experience in emergency setting with minimal supervision, NT Working with Children Card, CHC dated within 6 months"
+    },
+    {
+      "id": 1360,
+      "facility": "Milton Hospital",
+      "title": "Registered Nurse",
+      "ward": "General",
+      "location": "Milton, NSW",
+      "band": "RN/M2",
+      "fte": 4,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "RN2 and above classification"
+    },
+    {
+      "id": 1361,
+      "facility": "Milton Hospital",
+      "title": "Registered Nurse",
+      "ward": "ED",
+      "location": "Milton, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "RN2 and above classification"
     }
   ],
   "contacts": [
@@ -20849,7 +20879,17 @@
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
       "jobCount": 29
+    },
+    {
+      "email": "ISLHD-DistrictAgencyNursing@health.nsw.gov.au",
+      "name": "Deborah Wolak",
+      "role": "Nurse Manager - Workforce Development & Design/SSL",
+      "org": "Illawarra Shoalhaven Local Health District",
+      "phone": "",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "jobCount": 2
     }
   ],
-  "nextId": 1360
+  "nextId": 1362
 }
