@@ -20741,7 +20741,8 @@
       "startDate": "",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN2 and above classification"
+      "requirements": "RN2 and above classification",
+      "archived": true
     },
     {
       "id": 1361,
@@ -20756,7 +20757,68 @@
       "startDate": "",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN2 and above classification"
+      "requirements": "RN2 and above classification",
+      "archived": true
+    },
+    {
+      "id": 1362,
+      "facility": "Milton Hospital",
+      "title": "Registered Nurse",
+      "ward": "General",
+      "location": "Milton, NSW",
+      "band": "RN/M2",
+      "fte": 4,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "RN2 and above"
+    },
+    {
+      "id": 1363,
+      "facility": "Milton Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Milton, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "RN2 and above"
+    },
+    {
+      "id": 1364,
+      "facility": "Milton Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "General",
+      "location": "Milton, NSW",
+      "band": "EN2",
+      "fte": 4,
+      "hourlyRate": 14.88,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": ""
+    },
+    {
+      "id": 1365,
+      "facility": "Milton Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Emergency Department",
+      "location": "Milton, NSW",
+      "band": "EN2",
+      "fte": 1,
+      "hourlyRate": 14.88,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": ""
     }
   ],
   "contacts": [
@@ -20888,8 +20950,8 @@
       "phone": "",
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
-      "jobCount": 2
+      "jobCount": 6
     }
   ],
-  "nextId": 1362
+  "nextId": 1366
 }
