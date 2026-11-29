@@ -10870,7 +10870,8 @@
       "startDate": "04/01/2025",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Access to a car required to travel between accommodation and hospital"
+      "requirements": "Access to a car required to travel between accommodation and hospital",
+      "archived": true
     },
     {
       "id": 723,
@@ -10885,7 +10886,8 @@
       "startDate": "18/01/2025",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Access to a car required to travel between accommodation and hospital"
+      "requirements": "Access to a car required to travel between accommodation and hospital",
+      "archived": true
     },
     {
       "id": 724,
@@ -20819,6 +20821,36 @@
       "region": "NSW",
       "recurring": false,
       "requirements": ""
+    },
+    {
+      "id": 1366,
+      "facility": "Shoalhaven Hospital",
+      "title": "Registered Nurse",
+      "ward": "Various",
+      "location": "Shoalhaven, NSW",
+      "band": "RN/M2",
+      "fte": 9,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "RN2 and above classification required"
+    },
+    {
+      "id": 1367,
+      "facility": "Shoalhaven Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Various",
+      "location": "Shoalhaven, NSW",
+      "band": "EN2",
+      "fte": 9,
+      "hourlyRate": 14.88,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Suitable qualifications and experience as EEN"
     }
   ],
   "contacts": [
@@ -20951,7 +20983,17 @@
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "jobCount": 6
+    },
+    {
+      "email": "deborah.wolak@health.nsw.gov.au",
+      "name": "Deborah Wolak",
+      "role": "Nurse Manager - Workforce Development & Design/SSL",
+      "org": "Illawarra Shoalhaven Local Health District",
+      "phone": "",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "jobCount": 2
     }
   ],
-  "nextId": 1366
+  "nextId": 1368
 }
