@@ -21004,6 +21004,21 @@
       "region": "NT",
       "recurring": true,
       "requirements": "Current certificates per Section 5 AEC form required. Suitable for remote area nursing."
+    },
+    {
+      "id": 1378,
+      "facility": "Stanthorpe Hospital",
+      "title": "Registered Nurse",
+      "ward": "Theatre",
+      "location": "Stanthorpe, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 4,
+      "startDate": "07/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Advanced Life Support, cannulation, theatre experience (anaesthetics/PACU/recovery, day surgery/endoscopy, scrub/scout), on-call availability required."
     }
   ],
   "contacts": [
@@ -21168,5 +21183,5 @@
       "jobCount": 8
     }
   ],
-  "nextId": 1378
+  "nextId": 1379
 }
