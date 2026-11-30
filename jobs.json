@@ -20956,7 +20956,8 @@
       "startDate": "22/12/2024",
       "region": "NT",
       "recurring": false,
-      "requirements": "Current certificates per Section 5 AEC form required. Suitable for remote area nursing."
+      "requirements": "Current certificates per Section 5 AEC form required. Suitable for remote area nursing.",
+      "archived": true
     },
     {
       "id": 1375,
@@ -20971,7 +20972,8 @@
       "startDate": "18/12/2024",
       "region": "NT",
       "recurring": false,
-      "requirements": "Current certificates per Section 5 AEC form required. Management level position."
+      "requirements": "Current certificates per Section 5 AEC form required. Management level position.",
+      "archived": true
     },
     {
       "id": 1376,
