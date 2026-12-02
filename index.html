@@ -274,14 +274,14 @@
   .table-title { font-weight: 600; font-size: 14px; }
   .table-count { font-size: 12px; color: var(--text-muted); margin-left: 6px; }
   .table-scroll { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
   th {
     text-align: left;
-    padding: 9px 12px;
-    font-size: 11px;
+    padding: 8px 8px;
+    font-size: 10px;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.03em;
     color: var(--text-faint);
     background: var(--bg);
     border-bottom: 1px solid var(--border-light);
@@ -293,7 +293,7 @@
   .sort-icon { opacity: 0.3; margin-left: 3px; font-size: 10px; }
   th.sorted .sort-icon { opacity: 1; color: var(--accent); }
   td {
-    padding: 10px 12px;
+    padding: 8px 8px;
     border-bottom: 1px solid var(--border-light);
     vertical-align: middle;
     color: var(--text);
@@ -301,8 +301,8 @@
   tr:last-child td { border-bottom: none; }
   tr:hover td { background: #FAFAF8; }
   tr.new-row td { background: var(--new-highlight); }
-  .facility-name { font-weight: 500; }
-  .ward-name { font-size: 11px; color: var(--text-muted); margin-top: 1px; }
+  .facility-name { font-weight: 500; font-size: 12px; }
+  .ward-name { font-size: 10px; color: var(--text-muted); margin-top: 1px; }
 
   /* ── Badges ── */
   .badge {
@@ -434,7 +434,12 @@
   </div>
 
   <!-- Metrics -->
-  <div class="metrics">
+  <div style="display:flex;justify-content:flex-end;margin-bottom:6px;">
+    <button id="btn-toggle-metrics" style="font-family:inherit;font-size:11px;padding:3px 8px;border:1px solid var(--border);background:var(--surface);color:var(--text-muted);border-radius:var(--radius);cursor:pointer;">
+      Hide summary ▲
+    </button>
+  </div>
+  <div class="metrics" id="metrics-row">
     <div class="metric">
       <div class="metric-label">Total FTE</div>
       <div class="metric-value" id="m-fte">0</div>
@@ -499,6 +504,8 @@
         <button class="tab" data-tab="NT">Northern Territory <span class="tab-count" id="tc-NT"></span></button>
         <button class="tab" data-tab="NSW">New South Wales <span class="tab-count" id="tc-NSW"></span></button>
         <button class="tab" data-tab="archived" style="margin-left:auto;color:var(--text-faint);">Archived <span class="tab-count" id="tc-archived"></span></button>
+        <button class="tab" data-tab="roles" title="Condensed roles view — grouped across all start dates" style="color:var(--text-faint);padding:7px 10px;">📋 Roles</button>
+        <button class="tab" data-tab="contacts" title="Contacts captured from parsed emails" style="color:var(--text-faint);padding:7px 10px;">📇 Contacts</button>
         <button class="tab" data-tab="map" title="Vacancy map" style="color:var(--text-faint);padding:7px 10px;">🗺</button>
       </div>
       <input id="search-input" type="text" placeholder="Search facility or job title…" style="font-family:'DM Sans',sans-serif;font-size:13px;padding:7px 12px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);outline:none;width:240px;margin-top:10px;" />
@@ -537,6 +544,54 @@
         <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#EF9F27;vertical-align:middle;margin-right:4px;"></span>Northern Territory</span>
         <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#378ADD;vertical-align:middle;margin-right:4px;"></span>New South Wales</span>
         <span style="margin-left:auto;color:var(--text-muted);">Circle size = number of active vacancies</span>
+      </div>
+    </div>
+
+    <!-- Roles view -->
+    <div id="roles-container" style="display:none;padding:0;">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;">
+        <div id="roles-status" style="font-size:12px;color:var(--text-faint);"></div>
+        <button class="btn" id="btn-export-roles" style="font-size:11px;padding:5px 10px;">Export roles CSV</button>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead id="roles-thead">
+            <tr>
+              <th data-roles-sort="facility" style="cursor:pointer;">Facility <span class="sort-icon"></span></th>
+              <th data-roles-sort="title" style="cursor:pointer;">Job title <span class="sort-icon"></span></th>
+              <th data-roles-sort="location" style="cursor:pointer;">Location <span class="sort-icon"></span></th>
+              <th>Band</th>
+              <th data-roles-sort="fte" style="cursor:pointer;">Total FTE <span class="sort-icon"></span></th>
+              <th data-roles-sort="dates" style="cursor:pointer;">Date range <span class="sort-icon"></span></th>
+              <th data-roles-sort="value" style="cursor:pointer;">Total value <span class="sort-icon"></span></th>
+            </tr>
+          </thead>
+          <tbody id="roles-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Contacts view -->
+    <div id="contacts-container" style="display:none;padding:0;">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;">
+        <div id="contacts-status" style="font-size:12px;color:var(--text-faint);"></div>
+        <button class="btn" id="btn-export-contacts" style="font-size:11px;padding:5px 10px;">Export contacts</button>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead id="contacts-thead">
+            <tr>
+              <th data-contacts-sort="name" style="cursor:pointer;">Name <span class="sort-icon"></span></th>
+              <th data-contacts-sort="role" style="cursor:pointer;">Role <span class="sort-icon"></span></th>
+              <th data-contacts-sort="org" style="cursor:pointer;">Organisation <span class="sort-icon"></span></th>
+              <th data-contacts-sort="email" style="cursor:pointer;">Email <span class="sort-icon"></span></th>
+              <th data-contacts-sort="phone" style="cursor:pointer;">Phone <span class="sort-icon"></span></th>
+              <th data-contacts-sort="jobCount" style="cursor:pointer;">Jobs sent <span class="sort-icon"></span></th>
+              <th data-contacts-sort="lastSeen" style="cursor:pointer;">Last seen <span class="sort-icon"></span></th>
+            </tr>
+          </thead>
+          <tbody id="contacts-tbody"></tbody>
+        </table>
       </div>
     </div>
   </div>
@@ -596,10 +651,12 @@ async function loadJobs() {
   try {
     const data = await ghRequest('GET');
     const content = JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g, '')))));
-    jobs = content.jobs || DEFAULT_JOBS.map(j => Object.assign({}, j));
+    jobs = content.jobs || [];
+    contacts = content.contacts || [];
     nextId = content.nextId || jobs.reduce((m,j) => Math.max(m,j.id), 0) + 1;
     _ghSha = data.sha;
     localStorage.setItem('vj_jobs', JSON.stringify(jobs));
+    localStorage.setItem('vj_contacts', JSON.stringify(contacts));
     localStorage.setItem('vj_nextId', String(nextId));
     updateSaveIndicator('ok');
     const pb = document.getElementById('gh-push-banner');
@@ -613,6 +670,8 @@ async function loadJobs() {
       if (saved) {
         jobs = JSON.parse(saved);
         nextId = parseInt(localStorage.getItem('vj_nextId') || '8');
+        const savedContacts = localStorage.getItem('vj_contacts');
+        if (savedContacts) contacts = JSON.parse(savedContacts);
       } else {
         jobs = DEFAULT_JOBS.map(j => Object.assign({}, j));
         nextId = 8;
@@ -641,32 +700,72 @@ async function saveJobs() {
   // Always cache locally first (instant)
   try {
     localStorage.setItem('vj_jobs', JSON.stringify(jobs));
+    localStorage.setItem('vj_contacts', JSON.stringify(contacts));
     localStorage.setItem('vj_nextId', String(nextId));
   } catch(e) {}
 
-  // Then save to GitHub
+  // Then save to GitHub (with one retry on SHA conflict)
   updateSaveIndicator('saving');
-  try {
-    // Get latest SHA if we don't have it
+  const attemptSave = async () => {
     if (!_ghSha) {
       try {
         const current = await ghRequest('GET');
         _ghSha = current.sha;
       } catch(e) { /* file doesn't exist yet — first save */ }
     }
-
-    const payload = JSON.stringify({ jobs, nextId }, null, 2);
+    const payload = JSON.stringify({ jobs, contacts, nextId }, null, 2);
     const content = btoa(unescape(encodeURIComponent(payload)));
     const body = {
       message: `jobs update ${new Date().toISOString()}`,
       content,
       branch: GH_BRANCH,
-      ...(  _ghSha ? { sha: _ghSha } : {})
+      ...(_ghSha ? { sha: _ghSha } : {})
     };
     const result = await ghRequest('PUT', body);
     _ghSha = result.content.sha;
+  };
+
+  try {
+    await attemptSave();
     updateSaveIndicator('ok');
   } catch(e) {
+    // 409 = SHA conflict (another browser saved first). Fetch latest, re-merge.
+    const isConflict = e.message && (e.message.includes('409') || /does not match|is at .* but expected/i.test(e.message));
+    if (isConflict) {
+      console.warn('SHA conflict — fetching latest from GitHub and re-merging.');
+      try {
+        const current = await ghRequest('GET');
+        _ghSha = current.sha;
+        // Merge: take the remote version as base, then overlay our local jobs (local wins on conflict)
+        const remote = JSON.parse(decodeURIComponent(escape(atob(current.content.replace(/\n/g, '')))));
+        const remoteJobs = remote.jobs || [];
+        const remoteContacts = remote.contacts || [];
+        const remoteNextId = remote.nextId || 1;
+        const mergedById = {};
+        remoteJobs.forEach(j => { mergedById[j.id] = j; });
+        jobs.forEach(j => { mergedById[j.id] = j; }); // our local changes take precedence
+        jobs = Object.values(mergedById);
+
+        // Merge contacts by email — local wins
+        const mergedContacts = {};
+        remoteContacts.forEach(c => { if (c.email) mergedContacts[c.email.toLowerCase()] = c; });
+        contacts.forEach(c => { if (c.email) mergedContacts[c.email.toLowerCase()] = c; });
+        contacts = Object.values(mergedContacts);
+
+        nextId = Math.max(nextId, remoteNextId);
+        try {
+          localStorage.setItem('vj_jobs', JSON.stringify(jobs));
+          localStorage.setItem('vj_contacts', JSON.stringify(contacts));
+          localStorage.setItem('vj_nextId', String(nextId));
+        } catch(_) {}
+        await attemptSave();
+        updateSaveIndicator('ok');
+        render();
+        return;
+      } catch(mergeErr) {
+        console.warn('Re-merge failed:', mergeErr.message);
+      }
+    }
     console.warn('GitHub save failed:', e.message);
     updateSaveIndicator('error');
   }
@@ -687,6 +786,7 @@ function updateSaveIndicator(state) {
 }
 
 let jobs = [];
+let contacts = []; // {email, name, role, org, phone, lastSeen, jobCount}
 let nextId = 8;
 let newIds = new Set();
 let activeTab = 'all';
@@ -707,13 +807,45 @@ function getApiKey() { return localStorage.getItem('anthropic_api_key') || ''; }
 window.addEventListener('DOMContentLoaded', async () => {
   if (getGHToken()) document.getElementById('gh-banner').classList.add('hidden');
   await loadJobs();
+
+  // One-shot URL triggers:
+  //   ?reset=1       — wipe all data and push empty to GitHub
+  //   ?archiveall=1  — move every active role to the archive (history preserved)
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('reset') === '1') {
+    if (confirm('⚠ RESET: This will permanently wipe all parsed roles and contacts. Continue?')) {
+      jobs = [];
+      contacts = [];
+      nextId = 1;
+      try {
+        localStorage.setItem('vj_jobs', JSON.stringify(jobs));
+        localStorage.setItem('vj_contacts', JSON.stringify(contacts));
+        localStorage.setItem('vj_nextId', String(nextId));
+      } catch(e) {}
+      await saveJobs();
+      showToast('All data cleared. Fresh start ready.');
+      window.history.replaceState({}, '', window.location.pathname);
+    }
+  } else if (params.get('archiveall') === '1') {
+    const active = jobs.filter(j => !j.archived);
+    if (active.length === 0) {
+      showToast('Nothing to archive — all rows already archived');
+      window.history.replaceState({}, '', window.location.pathname);
+    } else if (confirm(`Move ${active.length} active role${active.length>1?'s':''} to the Archived tab? Data is preserved (not deleted) so you can reference historical opportunities later.`)) {
+      active.forEach(j => { j.archived = true; });
+      await saveJobs();
+      showToast(`Archived ${active.length} role${active.length>1?'s':''}. Fresh home page ready.`);
+      window.history.replaceState({}, '', window.location.pathname);
+    }
+  }
+
   if (getApiKey()) document.getElementById('api-banner').classList.add('hidden');
   render();
 
   // Load candidates in background — re-render once loaded to show match counts
   loadCandidates().then(ok => { if (ok) render(); });
 
-  // Column sort
+  // Column sort — main table
   document.querySelector('thead').addEventListener('click', e => {
     const th = e.target.closest('th[data-sort]');
     if (!th) return;
@@ -727,9 +859,39 @@ window.addEventListener('DOMContentLoaded', async () => {
     render();
   });
 
+  // Column sort — roles table
+  document.getElementById('roles-thead').addEventListener('click', e => {
+    const th = e.target.closest('th[data-roles-sort]');
+    if (!th) return;
+    const col = th.dataset.rolesSort;
+    if (rolesSortCol === col) {
+      rolesSortDir = rolesSortDir === 'desc' ? 'asc' : 'desc';
+    } else {
+      rolesSortCol = col;
+      rolesSortDir = ['facility','title','location','dates'].includes(col) ? 'asc' : 'desc';
+    }
+    renderRoles();
+  });
+
+  // Column sort — contacts table
+  document.getElementById('contacts-thead').addEventListener('click', e => {
+    const th = e.target.closest('th[data-contacts-sort]');
+    if (!th) return;
+    const col = th.dataset.contactsSort;
+    if (contactsSortCol === col) {
+      contactsSortDir = contactsSortDir === 'desc' ? 'asc' : 'desc';
+    } else {
+      contactsSortCol = col;
+      contactsSortDir = ['name','role','org','email','phone'].includes(col) ? 'asc' : 'desc';
+    }
+    renderContacts();
+  });
+
   document.getElementById('search-input').addEventListener('input', e => {
     searchQuery = e.target.value.trim();
-    render();
+    if (activeTab === 'roles') renderRoles();
+    else if (activeTab === 'contacts') renderContacts();
+    else render();
   });
 
   // Tab switching
@@ -739,24 +901,35 @@ window.addEventListener('DOMContentLoaded', async () => {
       document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
       btn.classList.add('active');
 
-      const tableScroll = document.querySelector('.table-scroll');
+      const tableScrolls = document.querySelectorAll('.table-scroll');
+      const mainTableScroll = tableScrolls[0];
       const tableFooter = document.getElementById('table-footer');
       const mapContainer = document.getElementById('map-container');
+      const rolesContainer = document.getElementById('roles-container');
+      const contactsContainer = document.getElementById('contacts-container');
       const searchInput = document.getElementById('search-input');
 
       // Hide everything first
-      tableScroll.style.display = 'none';
-      tableFooter.style.display = 'none';
-      mapContainer.style.display = 'none';
+      if (mainTableScroll) mainTableScroll.style.display = 'none';
+      if (tableFooter) tableFooter.style.display = 'none';
+      if (mapContainer) mapContainer.style.display = 'none';
+      if (rolesContainer) rolesContainer.style.display = 'none';
+      if (contactsContainer) contactsContainer.style.display = 'none';
       if (searchInput) searchInput.style.display = '';
 
       if (activeTab === 'map') {
         mapContainer.style.display = 'block';
         if (searchInput) searchInput.style.display = 'none';
         renderMap();
+      } else if (activeTab === 'roles') {
+        rolesContainer.style.display = 'block';
+        renderRoles();
+      } else if (activeTab === 'contacts') {
+        contactsContainer.style.display = 'block';
+        renderContacts();
       } else {
-        tableScroll.style.display = '';
-        tableFooter.style.display = '';
+        if (mainTableScroll) mainTableScroll.style.display = '';
+        if (tableFooter) tableFooter.style.display = '';
         render();
       }
     });
@@ -793,7 +966,27 @@ window.addEventListener('DOMContentLoaded', async () => {
 
   // Static button wiring
   document.getElementById('btn-export').addEventListener('click', exportCSV);
+  document.getElementById('btn-export-roles').addEventListener('click', exportRolesXlsx);
+  document.getElementById('btn-export-contacts').addEventListener('click', exportContactsXlsx);
+  // (previous fix-weeks and merge-dupes buttons removed — Bridget reset the pilot dataset instead)
+  (() => {
+  });
   document.getElementById('btn-toggle-parser').addEventListener('click', toggleParser);
+
+  // Metrics collapse toggle (remembers state)
+  const metricsRow = document.getElementById('metrics-row');
+  const toggleMetricsBtn = document.getElementById('btn-toggle-metrics');
+  const applyMetricsState = () => {
+    const collapsed = localStorage.getItem('metrics_collapsed') === '1';
+    metricsRow.style.display = collapsed ? 'none' : '';
+    toggleMetricsBtn.textContent = collapsed ? 'Show summary ▼' : 'Hide summary ▲';
+  };
+  applyMetricsState();
+  toggleMetricsBtn.addEventListener('click', () => {
+    const collapsed = localStorage.getItem('metrics_collapsed') === '1';
+    localStorage.setItem('metrics_collapsed', collapsed ? '0' : '1');
+    applyMetricsState();
+  });
   document.getElementById('btn-save-key').addEventListener('click', saveApiKey);
   document.getElementById('parse-header-toggle').addEventListener('click', toggleParser);
   document.getElementById('btn-parse').addEventListener('click', parseEmail);
@@ -826,8 +1019,38 @@ window.addEventListener('DOMContentLoaded', async () => {
     const recurringBtn = e.target.closest('[data-recurring]');
     const expandBtn = e.target.closest('[data-expand]');
     const matchesBtn = e.target.closest('[data-matches]');
-    if (removeBtn) removeJob(Number(removeBtn.dataset.removeid));
-    if (restoreBtn) restoreJob(Number(restoreBtn.dataset.restoreid));
+    const editWeeksCell = e.target.closest('[data-editweeksid]');
+    const editFteCell = e.target.closest('[data-editftid]');
+    if (editWeeksCell && !removeBtn && !recurringBtn && !expandBtn && !matchesBtn && !restoreBtn) {
+      const id = Number(editWeeksCell.dataset.editweeksid);
+      const job = jobs.find(x => x.id === id);
+      if (job) {
+        const current = job.weeks || '';
+        const v = prompt(`Edit contract length (weeks) for ${job.facility} — ${job.title}:\n(Use 0 for ongoing)`, current);
+        if (v !== null) updateWeeks(id, v);
+      }
+      return;
+    }
+    if (editFteCell && !removeBtn && !recurringBtn && !expandBtn && !matchesBtn && !restoreBtn) {
+      const id = Number(editFteCell.dataset.editftid);
+      const job = jobs.find(x => x.id === id);
+      if (job) {
+        const current = job.fte || '';
+        const v = prompt(`Edit FTE (number of placements) for ${job.facility} — ${job.title}:`, current);
+        if (v !== null) updateFte(id, v);
+      }
+      return;
+    }
+    if (removeBtn) {
+      const ids = String(removeBtn.dataset.removeid).split(',').map(Number);
+      ids.forEach(id => { const j = jobs.find(x => x.id === id); if (j) j.archived = true; });
+      saveJobs(); render();
+    }
+    if (restoreBtn) {
+      const ids = String(restoreBtn.dataset.restoreid).split(',').map(Number);
+      ids.forEach(id => { const j = jobs.find(x => x.id === id); if (j) j.archived = false; });
+      saveJobs(); render();
+    }
     if (recurringBtn) toggleRecurring(Number(recurringBtn.dataset.recurring));
     if (expandBtn) {
       const id = Number(expandBtn.dataset.expand);
@@ -1076,8 +1299,9 @@ function getNSWRateTable(startDate) {
 }
 
 function getNSWRate(band, location, facility, startDate) {
-  // Handle no-reimbursement LHDs
-  if (isNoReimbursement(location, facility)) return 0;
+  // "No Reimbursement" LHDs (Hunter New England, Far West) do NOT mean no commission —
+  // it means no travel/accommodation reimbursement. Commission still applies at
+  // normal NSW rates. So we don't zero these out.
 
   var rates = getNSWRateTable(startDate);
   var mmm = getNSWMmm(location, facility);
@@ -1224,8 +1448,24 @@ function normalizeProfession(q) {
   return null;
 }
 
+function getCandidateProfessions(candidate) {
+  // Return the SET of professions this candidate qualifies as (they can be multiple, e.g. "RN & Midwife")
+  const combined = ((candidate.qualification || '') + ' ' + (candidate.currentRole || '')).toUpperCase();
+  const profs = new Set();
+  if (combined.includes('MIDWIFE')) profs.add('Midwife');
+  if (/\bRN\b|REGISTERED NURSE/.test(combined)) profs.add('RN');
+  if (/\bEN\b|ENROLLED NURSE/.test(combined)) profs.add('EN');
+  if (/\bCN\b|CLINICAL NURSE/.test(combined)) profs.add('CN');
+  if (/NURSE PRACT|\bNP\b/.test(combined)) profs.add('NP');
+  if (/\bAIN\b|ASSISTANT IN NURSING/.test(combined)) profs.add('AIN');
+  if (/\bPCA\b|PERSONAL CARE/.test(combined)) profs.add('PCA');
+  return profs;
+}
+
 function professionMatches(candidate, jobTitle) {
-  const cp = normalizeProfession(candidate.qualification || candidate.currentRole);
+  const candProfs = getCandidateProfessions(candidate);
+  if (candProfs.size === 0) return false;
+
   const jt = (jobTitle || '').toUpperCase();
 
   // Determine which profession the JOB is asking for
@@ -1241,13 +1481,13 @@ function professionMatches(candidate, jobTitle) {
 
   if (!jobProf) return false;
 
-  // Now check candidate profession matches — strict
-  if (jobProf === 'Midwife') return cp === 'Midwife';
-  if (jobProf === 'EN') return cp === 'EN';
-  if (jobProf === 'NP') return cp === 'NP' || cp === 'RN'; // RN can step up sometimes
-  if (jobProf === 'CNC' || jobProf === 'CN' || jobProf === 'NUM') return cp === 'CN' || cp === 'RN'; // CN roles can take experienced RNs
-  if (jobProf === 'AIN') return cp === 'AIN' || (cp || '').includes('PCA');
-  if (jobProf === 'RN') return cp === 'RN' || cp === 'CN' || cp === 'NP'; // RN roles can take CN/NP overqualified
+  // Strict match — candidate must ACTUALLY hold that profession
+  if (jobProf === 'Midwife') return candProfs.has('Midwife');
+  if (jobProf === 'EN') return candProfs.has('EN');
+  if (jobProf === 'NP') return candProfs.has('NP');
+  if (jobProf === 'CNC' || jobProf === 'CN' || jobProf === 'NUM') return candProfs.has('CN') || candProfs.has('NP');
+  if (jobProf === 'AIN') return candProfs.has('AIN') || candProfs.has('PCA');
+  if (jobProf === 'RN') return candProfs.has('RN') || candProfs.has('CN') || candProfs.has('NP') || candProfs.has('Midwife');
 
   return false;
 }
@@ -1274,13 +1514,24 @@ function detectSpecialty(job) {
   return null;
 }
 
+function cleanSpecText(candidate) {
+  // Strip Vincere junk that isn't a real clinical specialisation
+  const raw = ((candidate.specialisation || '') + ' ' + (candidate.subSpecialisation || '') + ' ' + (candidate.skills || ''));
+  return raw
+    .replace(/COVID response/gi, '')
+    .replace(/\d+\.\s*Job Level/gi, '')
+    .replace(/Z\.\s*Other/gi, '')
+    .replace(/\bOther\b/gi, '')
+    .toLowerCase();
+}
+
 function candidateHasSpecialty(candidate, specialty) {
-  const candText = ((candidate.specialisation || '') + ' ' + (candidate.subSpecialisation || '') + ' ' + (candidate.skills || '') + ' ' + (candidate.currentRole || '') + ' ' + (candidate.qualification || '')).toLowerCase();
+  const candText = cleanSpecText(candidate) + ' ' + (candidate.currentRole || '').toLowerCase() + ' ' + (candidate.qualification || '').toLowerCase();
   return specialty.keywords.some(k => candText.includes(k));
 }
 
 function specialisationScore(candidate, job) {
-  const candSpec = ((candidate.specialisation || '') + ' ' + (candidate.subSpecialisation || '') + ' ' + (candidate.skills || '')).toLowerCase();
+  const candSpec = cleanSpecText(candidate);
   const jobContext = ((job.ward || '') + ' ' + (job.title || '') + ' ' + (job.requirements || '')).toLowerCase();
   const keywords = ['emergency','ed','icu','intensive care','perioperative','theatre','surgical','medical','mental health','mh','paediatric','peds','aged care','community','remote','maternity','neonatal','midwife','palliative','rehabilitation','oncology','cardiology','renal','dialysis','operating','recovery'];
   const matched = keywords.filter(k => candSpec.includes(k) && jobContext.includes(k));
@@ -1318,7 +1569,7 @@ function scoreCandidate(candidate, job) {
     spec.score = 50;
     spec.matches = [requiredSpecialty.name];
   } else {
-    const candSpecText = ((candidate.specialisation || '') + ' ' + (candidate.subSpecialisation || '') + ' ' + (candidate.skills || '')).toLowerCase().trim();
+    const candSpecText = cleanSpecText(candidate).trim();
     if (candSpecText && candSpecText.length > 5 && spec.score === 0) {
       spec.score = 20;
       spec.matches = ['has clinical experience'];
@@ -1475,9 +1726,10 @@ function renderCandidateRows(matches) {
 function renderMap() {
   if (!mapInstance) {
     mapInstance = L.map('map').setView([-25, 134], 4); // centered on Australia
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '© OpenStreetMap',
-      maxZoom: 18
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+      attribution: '© OpenStreetMap contributors © CARTO',
+      subdomains: 'abcd',
+      maxZoom: 19
     }).addTo(mapInstance);
   }
 
@@ -1527,6 +1779,240 @@ function renderMap() {
 
   // Force a redraw — Leaflet doesn't render properly if container was hidden when initialised
   setTimeout(() => mapInstance.invalidateSize(), 100);
+}
+
+var rolesSortCol = 'value';
+var rolesSortDir = 'desc';
+
+function renderRoles() {
+  const tbody = document.getElementById('roles-tbody');
+  const status = document.getElementById('roles-status');
+
+  // Only keep NSW active/upcoming roles — stale, archived, and non-NSW excluded
+  // (QLD/NT less profitable; NSW is the fill priority)
+  const activeOnly = jobs.filter(j => {
+    if (j.archived) return false;
+    if (j.region !== 'NSW') return false;
+    const s = jobStatus(j);
+    return s === 'active' || s === 'upcoming';
+  }).filter(j => {
+    if (!searchQuery) return true;
+    const q = searchQuery.toLowerCase();
+    return j.facility.toLowerCase().includes(q) || j.title.toLowerCase().includes(q) || j.location.toLowerCase().includes(q);
+  });
+
+  const groupMap = {};
+  activeOnly.forEach(j => {
+    const key = [
+      (j.facility||'').toLowerCase().trim(),
+      (j.ward||'').toLowerCase().trim(),
+      (j.title||'').toLowerCase().trim(),
+    ].join('|');
+    if (!groupMap[key]) {
+      groupMap[key] = {
+        facility: j.facility,
+        ward: j.ward,
+        title: j.title,
+        location: j.location,
+        region: j.region,
+        bands: new Set(),
+        totalFte: 0,
+        placementCount: 0,
+        jobIds: [],
+        dates: [],
+        totalValue: 0,
+        sampleJob: j,
+      };
+    }
+    const g = groupMap[key];
+    g.bands.add(j.band || '-');
+    g.totalFte += j.fte;
+    g.placementCount += 1;
+    g.jobIds.push(j.id);
+    if (j.startDate) g.dates.push(j.startDate);
+    g.totalValue += contractValue(j);
+  });
+
+  const parseAus2 = s => { const p = (s||'').split('/').map(Number); return p.length === 3 ? new Date(p[2], p[1]-1, p[0]).getTime() : 0; };
+  const getRoleSortVal = g => {
+    switch(rolesSortCol) {
+      case 'facility':   return (g.facility||'').toLowerCase();
+      case 'title':      return (g.title||'').toLowerCase();
+      case 'location':   return (g.location||'').toLowerCase();
+      case 'fte':        return g.totalFte;
+      case 'placements': return g.placementCount;
+      case 'dates':      return g.dates.length ? parseAus2(g.dates.slice().sort()[0]) : 0;
+      case 'value':
+      default:           return g.totalValue;
+    }
+  };
+  const groups = Object.values(groupMap).sort((a,b) => {
+    // Rows with no dates sink to the bottom regardless of sort column
+    const aHas = a.dates.length > 0 ? 1 : 0;
+    const bHas = b.dates.length > 0 ? 1 : 0;
+    if (aHas !== bHas) return bHas - aHas;
+    const va = getRoleSortVal(a), vb = getRoleSortVal(b);
+    if (va < vb) return rolesSortDir === 'asc' ? -1 : 1;
+    if (va > vb) return rolesSortDir === 'asc' ? 1 : -1;
+    return 0;
+  });
+
+  // Update sort indicators
+  document.querySelectorAll('#roles-thead th[data-roles-sort]').forEach(th => {
+    const col = th.dataset.rolesSort;
+    const icon = th.querySelector('.sort-icon');
+    if (col === rolesSortCol) {
+      th.classList.add('sorted');
+      icon.textContent = rolesSortDir === 'asc' ? '↑' : '↓';
+    } else {
+      th.classList.remove('sorted');
+      icon.textContent = '↕';
+    }
+  });
+  status.innerHTML = `<strong>${groups.length}</strong> unique NSW role${groups.length===1?'':'s'} across <strong>${activeOnly.length}</strong> active placement${activeOnly.length===1?'':'s'} · <span style="color:var(--text-muted);">priority fill region</span>`;
+
+  if (!groups.length) {
+    tbody.innerHTML = `<tr><td colspan="7" style="padding:2rem;text-align:center;color:var(--text-faint);">No active NSW roles</td></tr>`;
+    return;
+  }
+
+  const parseAus = s => { const p = (s||'').split('/').map(Number); return p.length === 3 ? new Date(p[2], p[1]-1, p[0]) : null; };
+
+  tbody.innerHTML = groups.map(g => {
+    const bandList = [...g.bands].join(', ');
+    const sortedDates = g.dates.slice().sort((a,b) => (parseAus(a)||0) - (parseAus(b)||0));
+    const dateRange = sortedDates.length === 0 ? 'No dates' :
+      sortedDates.length === 1 ? sortedDates[0] :
+      `${sortedDates[0]} → ${sortedDates[sortedDates.length-1]}`;
+
+    const specTag = deriveSpecTag(g.ward, g.title);
+    const titleWithTag = specTag
+      ? `${esc(g.title)} <span style="font-size:10px;padding:2px 6px;border-radius:99px;background:${specTag.color};color:${specTag.text};font-weight:500;margin-left:4px;">${esc(specTag.label)}</span>`
+      : esc(g.title);
+
+    return `
+      <tr>
+        <td>
+          <div class="facility-name">${esc(g.facility)}</div>
+          <div class="ward-name">${esc(g.ward)}</div>
+        </td>
+        <td>${titleWithTag}</td>
+        <td>${esc(g.location)}</td>
+        <td style="font-size:11px;color:var(--text-muted);">${esc(bandList)}</td>
+        <td style="font-weight:600;">${g.totalFte}</td>
+        <td style="font-size:11px;color:var(--text-muted);">${esc(dateRange)}</td>
+        <td><span class="contract-value${g.totalValue===0?' zero':''}">${fmtMoney(g.totalValue)}</span></td>
+      </tr>`;
+  }).join('');
+}
+
+function deriveSpecTag(ward, title) {
+  const txt = ((ward||'') + ' ' + (title||'')).toLowerCase();
+  // Priority order — most specific first
+  if (/midwife|maternity|birthing|antenatal|postnatal|obstetric|labour/.test(txt)) return { label: 'Maternity', color: '#F5E6F0', text: '#8C2F6E' };
+  if (/\bed\b|emergency|triage|a&e/.test(txt)) return { label: 'ED', color: '#FCE4E4', text: '#A82424' };
+  if (/\bicu\b|intensive care|critical care|hdu|high dependency/.test(txt)) return { label: 'ICU', color: '#E4F0FC', text: '#1A4F8A' };
+  if (/mental health|\bmh\b|psych|behavioural/.test(txt)) return { label: 'Mental Health', color: '#E8E4FC', text: '#4A2A8E' };
+  if (/aged care|residential|dementia|geriatric/.test(txt)) return { label: 'Aged Care', color: '#F5EEE0', text: '#8A5A1A' };
+  if (/palliative|end of life|hospice/.test(txt)) return { label: 'Palliative', color: '#F0E4FC', text: '#6A2A8E' };
+  if (/paediatric|paeds|nicu|scn|children/.test(txt)) return { label: 'Paeds', color: '#FCE8E4', text: '#A84424' };
+  if (/perioperative|theatre|operating|anaesthet|recovery|scrub|scout/.test(txt)) return { label: 'Theatre', color: '#E4FCF0', text: '#1A6E4A' };
+  if (/renal|dialysis|nephrology/.test(txt)) return { label: 'Renal', color: '#E4F5FC', text: '#1A6A8A' };
+  if (/oncology|cancer|chemo|haematology/.test(txt)) return { label: 'Oncology', color: '#FCECF4', text: '#8E2A5A' };
+  if (/community|district|home care/.test(txt)) return { label: 'Community', color: '#E4FCE8', text: '#2A6E3A' };
+  if (/remote|outreach|phc|primary health/.test(txt)) return { label: 'Remote', color: '#FCF4E0', text: '#8A6E1A' };
+  if (/medical.surgical|medical\/surgical|med.surg/.test(txt)) return { label: 'Med/Surg', color: '#EFEFEF', text: '#555' };
+  if (/surgical|surgery/.test(txt)) return { label: 'Surgical', color: '#E4F0FC', text: '#2A5A8A' };
+  if (/medical|ward/.test(txt)) return { label: 'Medical', color: '#EFEFEF', text: '#555' };
+  if (/mps|multi.purpose/.test(txt)) return { label: 'MPS', color: '#EFEFEF', text: '#555' };
+  return null;
+}
+
+// ── Contacts view ────────────────────────────────────────
+var contactsSortCol = 'lastSeen';
+var contactsSortDir = 'desc';
+
+function renderContacts() {
+  const tbody = document.getElementById('contacts-tbody');
+  const status = document.getElementById('contacts-status');
+
+  const filtered = (contacts || []).filter(c => {
+    if (!searchQuery) return true;
+    const q = searchQuery.toLowerCase();
+    return (c.name||'').toLowerCase().includes(q)
+      || (c.email||'').toLowerCase().includes(q)
+      || (c.org||'').toLowerCase().includes(q)
+      || (c.role||'').toLowerCase().includes(q);
+  });
+
+  const getVal = c => {
+    switch(contactsSortCol) {
+      case 'name': return (c.name||'').toLowerCase();
+      case 'role': return (c.role||'').toLowerCase();
+      case 'org': return (c.org||'').toLowerCase();
+      case 'email': return (c.email||'').toLowerCase();
+      case 'phone': return (c.phone||'').toLowerCase();
+      case 'jobCount': return c.jobCount || 0;
+      case 'lastSeen':
+      default: return c.lastSeen || '';
+    }
+  };
+  filtered.sort((a,b) => {
+    const va = getVal(a), vb = getVal(b);
+    if (va < vb) return contactsSortDir === 'asc' ? -1 : 1;
+    if (va > vb) return contactsSortDir === 'asc' ? 1 : -1;
+    return 0;
+  });
+
+  document.querySelectorAll('#contacts-thead th[data-contacts-sort]').forEach(th => {
+    const col = th.dataset.contactsSort;
+    const icon = th.querySelector('.sort-icon');
+    if (col === contactsSortCol) {
+      th.classList.add('sorted');
+      icon.textContent = contactsSortDir === 'asc' ? '↑' : '↓';
+    } else {
+      th.classList.remove('sorted');
+      icon.textContent = '↕';
+    }
+  });
+
+  status.innerHTML = `<strong>${filtered.length}</strong> contact${filtered.length===1?'':'s'} captured from parsed emails`;
+
+  if (!filtered.length) {
+    tbody.innerHTML = `<tr><td colspan="7" style="padding:2rem;text-align:center;color:var(--text-faint);">No contacts yet — parse an email to capture sender details</td></tr>`;
+    return;
+  }
+
+  tbody.innerHTML = filtered.map(c => `
+    <tr>
+      <td style="font-weight:500;">${esc(c.name || '—')}</td>
+      <td style="font-size:11px;color:var(--text-muted);">${esc(c.role || '—')}</td>
+      <td>${esc(c.org || '—')}</td>
+      <td><a href="mailto:${esc(c.email)}" style="color:var(--accent);text-decoration:none;">${esc(c.email)}</a></td>
+      <td style="font-size:11px;color:var(--text-muted);">${esc(c.phone || '—')}</td>
+      <td style="font-weight:600;">${c.jobCount || 0}</td>
+      <td style="font-size:11px;color:var(--text-muted);">${esc(c.lastSeen || '—')}</td>
+    </tr>`).join('');
+}
+
+function exportContactsXlsx() {
+  if (!contacts.length) { showToast('No contacts to export'); return; }
+  const data = contacts.map(c => ({
+    'Name': c.name || '',
+    'Role': c.role || '',
+    'Organisation': c.org || '',
+    'Email': c.email || '',
+    'Phone': c.phone || '',
+    'Jobs sent': c.jobCount || 0,
+    'First seen': c.firstSeen || '',
+    'Last seen': c.lastSeen || '',
+  }));
+  const ws = XLSX.utils.json_to_sheet(data);
+  ws['!cols'] = [{wch:22},{wch:30},{wch:36},{wch:30},{wch:16},{wch:10},{wch:12},{wch:12}];
+  const wb = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb, ws, 'Contacts');
+  XLSX.writeFile(wb, 'contacts_' + new Date().toISOString().slice(0,10) + '.xlsx');
+  showToast('Contacts exported');
 }
 
 function autoRate(job) {
@@ -1619,18 +2105,23 @@ async function parseEmail() {
   const systemPrompt = `You are a data extraction assistant for a healthcare staffing agency dashboard. 
 Extract job placement details from healthcare job emails and return ONLY a valid JSON array.
 Each object must have these exact fields:
-- facility: string (hospital or health service name)
+- facility: string (the specific HOSPITAL or HEALTH FACILITY name — e.g. "Batlow Hospital", "Cooma District Hospital", "Royal Darwin Hospital". NEVER use just the LHD/HHS acronym like "MLHD", "SNSWLHD", "NSW Health MLHD", or "Central Queensland HHS" as the facility — those are health districts, not facilities. If the email lists a role by LHD without naming the specific site, look at the location/town field and append "Hospital" (e.g. location "Batlow" → facility "Batlow Hospital"). Always use the same facility name wording for the same physical site so duplicate detection works.)
 - title: string (job title e.g. "Registered Nurse", "Midwife", "Mental Health Clinician")
 - ward: string (ward, unit, or team name)
 - location: string (city and state e.g. "Mackay, QLD")
 - band: string (grade/classification e.g. "RN Grade 5", "Midwife Grade 5", "CNC NG6")
-- fte: number (number of placements/positions available)
-- weeks: number (contract length in weeks, calculated from start/end dates if needed. Round to nearest whole week. Use 0 if the role is ongoing/permanent with no fixed end date)
-- startDate: string (contract start date in DD/MM/YYYY format, or "" if not found)
+- fte: number (number of placements/positions available for THIS specific role. Must be a whole integer between 1 and 10 in almost all cases — rural hospitals rarely need more than 2-3 nurses, metro hospitals rarely more than 5. If you see "1-6" or "1 of 6" or "1x RN", that is FTE 1, not 16. If you see "16 hours" or "76 hrs/fortnight" those are hours, NOT FTE. If unclear, default to 1. Never return numbers above 10 unless the email EXPLICITLY lists a specific number with the words "placements" or "FTE" or "positions available" alongside.)
+- weeks: number (contract length in weeks, calculated ONLY from the CONTRACT start/end dates shown near labels like "Dates:", "Contract Dates:", "Start/End", or in the subject line "ASAP-DD.MM.YYYY" format. Round to nearest whole week. Use -1 if you CANNOT find a contract end date AND the role is not explicitly described as ongoing/permanent/panel/EOI. Use 0 ONLY when the email explicitly states the role is ongoing, permanent, EOI, talent pool, panel, or similar wording. NEVER use compliance validity dates (AHPRA expiry, NPC validity, WWCC expiry, "valid for X years", "within the last X months") as contract dates — these are compliance requirements, NOT contract length. If calculated weeks exceeds 52, set weeks=-1 (unknown) unless the email explicitly says it's an ongoing/permanent/panel arrangement.)
+- startDate: string (CONTRACT start date in DD/MM/YYYY format, or "" if not found or if the role is ASAP-to-fill with no specific start. Do NOT use compliance dates.)
 - requirements: string (a concise summary of mandatory experience, qualifications, certifications, and skills required for the role — e.g. "Min 3 years ED experience, BLS/ALS certs, ieMR proficiency desirable". Keep to 1-2 sentences. Use "" if none specified)
 - region: string (derive from sender email domain: "@health.qld.gov.au" = "QLD", "@nt.gov.au" = "NT", "@health.nsw.gov.au" = "NSW", otherwise "Other")
 - recurring: boolean (true if the email contains language suggesting the role is ongoing, recurring, regularly rostered, "as required", "ongoing", "expressions of interest", "talent pool", "panel", or similar. Otherwise false)
-- filled: boolean (true if the email subject or body indicates the role has been FILLED, e.g. "FILLED" in subject, "this request has been filled", "position has been filled", "vacancy has been filled". Otherwise false)
+- filled: boolean (true if the email indicates the role is no longer available for any reason — includes: "FILLED", "this request has been filled", "position has been filled", "vacancy has been filled", "CANCELLED", "cancelled", "this request has been cancelled", "no longer required", "withdrawn", "closed", "position cancelled", "request cancelled", "Queensland Health staff returning", "internal staff returning", "no longer needed", or any similar language. If the email is a short cancellation/fill notification referring to a prior vacancy email, set filled=true and extract the facility/role from the subject line or the quoted original request below.)
+- contactName: string (full name of the person who sent the email or signed off, from the signature block. Use "" if not found)
+- contactEmail: string (email address of the sender, typically shown in the From: line or signature. Use "" if not found)
+- contactRole: string (job title of the sender e.g. "Administration/Credentialing Officer", "Placement Coordinator". Use "" if not found)
+- contactOrg: string (the LHD, HHS or health service they work for e.g. "Southern NSW Local Health District", "Central Queensland HHS". Use "" if not found)
+- contactPhone: string (phone number if present in the signature. Use "" if not found)
 
 NT Health rate note: NT roles use NT Health EA pay rates. Map NT grades as follows — N2/RN 2.x = normal RN ($53.50 base), N3/RN 3.x = in charge/clinical nurse ($73.73 base), N4/RN 4.x = CNC/remote area nurse/senior MH/home birth ($82.05 base), N5/RN 5.x = management ($90.36 base). Default to RN 2.1 if grade is unknown. Use the grade as the band field e.g. "RN 4.1".
 
@@ -1639,6 +2130,8 @@ NSW rate note: NSW roles use NSW Health standard commission rates. Use NSW produ
 Rules:
 - If multiple distinct roles are in the email, return one object per role. All roles in the same email share the same region.
 - If dates are given, calculate weeks = ceil((end - start) / 7).
+- DO NOT CREATE A ROW for generic/pool/EOI/panel listings where the "facility" is actually just an LHD name (Southern NSW Local Health District, Murrumbidgee LHD, Hunter New England LHD, Western NSW, Far West LHD etc.) and the "location" is vague ("Various", "Multiple locations", "Rural sites", "Western NSW", "Southern NSW"). These are blanket pool advertisements, not specific vacancies. Only extract rows where you can identify a specific HOSPITAL or named SITE AT A SPECIFIC LOCATION.
+- DO NOT CREATE DUPLICATE ROWS. If the same role appears multiple times in an email (summary section + detail section), return it only once.
 - CRITICAL: Return ONLY the raw JSON array. No markdown. No code fences. No explanation before or after. No "Here is..." or "Based on...". Start your response with [ and end with ]. Nothing else.
 - Never include hourlyRate in the output.`;
 
@@ -1652,8 +2145,8 @@ Rules:
         'anthropic-dangerous-direct-browser-access': 'true'
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-5',
-        max_tokens: 6000,
+        model: 'claude-sonnet-5-5',
+        max_tokens: 16000,
         system: systemPrompt,
         messages: [{ role: 'user', content: userContent }]
       })
@@ -1666,45 +2159,128 @@ Rules:
 
     const data = await resp.json();
     const raw = data.content.map(b => b.text || '').join('').trim();
+    const wasTruncated = data.stop_reason === 'max_tokens';
 
-    // Robust JSON extraction
+    // Robust JSON extraction — tolerant of truncated responses
     let clean = raw;
     clean = clean.replace(/```json\s*/gi, '').replace(/```\s*/gi, '').trim();
 
-    // Try to find array first
+    // Find start of array
     let start = clean.indexOf('[');
-    let end = clean.lastIndexOf(']');
 
-    // If no array, try wrapping a single object
+    // If no array marker, try wrapping a single object
     if (start === -1) {
       const objStart = clean.indexOf('{');
       const objEnd = clean.lastIndexOf('}');
       if (objStart !== -1 && objEnd !== -1) {
         clean = '[' + clean.slice(objStart, objEnd + 1) + ']';
-        start = 0; end = clean.length - 1;
+        start = 0;
+      } else {
+        throw new Error('No JSON in response. Try smaller email or fewer attachments.');
       }
     }
 
-    if (start === -1 || end === -1 || end < start) throw new Error('No JSON array found in response. Try pasting just the email text without the attachment, or split into smaller emails.');
-    clean = clean.slice(start, end + 1);
+    // Walk character by character from the start, respecting strings, to find
+    // the highest-numbered position where the array is still valid (ends at a
+    // complete object). This lets us keep as many complete entries as possible
+    // when the response was truncated mid-object.
+    let parsed = null;
+    const scanFrom = clean.slice(start);
+    let depth = 0, inStr = false, escape = false, lastGoodEnd = -1;
+    for (let i = 0; i < scanFrom.length; i++) {
+      const c = scanFrom[i];
+      if (escape) { escape = false; continue; }
+      if (c === '\\') { escape = true; continue; }
+      if (c === '"') { inStr = !inStr; continue; }
+      if (inStr) continue;
+      if (c === '[' || c === '{') depth++;
+      else if (c === ']' || c === '}') {
+        depth--;
+        if (depth === 1 && c === '}') lastGoodEnd = i; // closed an object at top level of the array
+        if (depth === 0 && c === ']') { lastGoodEnd = i; break; }
+      }
+    }
 
-    // Fix truncated responses
-    clean = clean.replace(/,\s*\{[^}]*$/, '');
-    if (!clean.endsWith(']')) clean += ']';
+    if (lastGoodEnd === -1) throw new Error('Response was truncated before any complete role. Try smaller email or fewer attachments.');
 
-    let parsed;
+    // Reconstruct a valid array ending at the last complete object
+    let candidate = scanFrom.slice(0, lastGoodEnd + 1);
+    if (!candidate.endsWith(']')) candidate += ']';
+
     try {
-      parsed = JSON.parse(clean);
+      parsed = JSON.parse(candidate);
     } catch(e) {
-      // Last resort — try to salvage by removing last item if truncated
-      clean = clean.replace(/,\s*\{[^}]*\}\s*$/, '') + ']';
-      parsed = JSON.parse(clean);
+      // One more try: strip trailing incomplete fragments
+      candidate = candidate.replace(/,\s*\{[^}]*$/, '');
+      if (!candidate.endsWith(']')) candidate += ']';
+      parsed = JSON.parse(candidate);
+    }
+
+    if (wasTruncated) {
+      console.warn('Response was truncated. Parsed', parsed.length, 'complete roles. Some may be missing — consider splitting the email.');
     }
 
     if (!Array.isArray(parsed) || parsed.length === 0) throw new Error('No roles found in email.');
 
     let added = 0;
     let archivedCount = 0;
+    let smartReplacedCount = 0;
+
+    // Smart replace — always on. Before adding the new roles, archive any existing
+    // non-archived roles at the facilities mentioned in this email. The new list
+    // becomes the current truth for those facilities.
+    // Normalise facility names so "MLHD", "NSW Health MLHD", "Batlow Hospital" etc.
+    // match when they refer to the same site via a shared location keyword.
+    const normFacility = s => (s||'').toLowerCase()
+      .replace(/\b(nsw health|nsw|qld health|qld|nt health|nt)\b/g, '')
+      .replace(/\b(mlhd|snswlhd|hnelhd|wnswlhd|fwlhd|nnswlhd|islhd|cqhhs|cahhs|nwhhs|hhs|lhd|phn|chns)\b/g, '')
+      .replace(/\b(hospital|health service|centre|center|district)\b/g, '')
+      .replace(/[^\w]+/g, ' ')
+      .trim();
+    const parsedFacilities = new Set(
+      parsed.filter(j => !j.filled && j.facility).map(j => normFacility(j.facility))
+    );
+    jobs.forEach(existing => {
+      if (existing.archived) return;
+      const nf = normFacility(existing.facility);
+      if (!nf) return;
+      if (parsedFacilities.has(nf)) {
+        existing.archived = true;
+        smartReplacedCount++;
+      }
+    });
+
+    // Extract and merge contacts — all parsed roles typically share one sender
+    const today = new Date().toISOString().slice(0,10);
+    let contactsAddedCount = 0;
+    let contactsUpdatedCount = 0;
+    parsed.forEach(j => {
+      const email = (j.contactEmail||'').trim().toLowerCase();
+      if (!email) return;
+      const existing = contacts.find(c => (c.email||'').toLowerCase() === email);
+      if (existing) {
+        if (j.contactName && !existing.name) existing.name = j.contactName;
+        if (j.contactRole && !existing.role) existing.role = j.contactRole;
+        if (j.contactOrg && !existing.org) existing.org = j.contactOrg;
+        if (j.contactPhone && !existing.phone) existing.phone = j.contactPhone;
+        existing.lastSeen = today;
+        existing.jobCount = (existing.jobCount || 0) + (j.filled ? 0 : 1);
+        contactsUpdatedCount++;
+      } else {
+        contacts.push({
+          email: j.contactEmail.trim(),
+          name: j.contactName || '',
+          role: j.contactRole || '',
+          org: j.contactOrg || '',
+          phone: j.contactPhone || '',
+          firstSeen: today,
+          lastSeen: today,
+          jobCount: j.filled ? 0 : 1,
+        });
+        contactsAddedCount++;
+      }
+    });
+
     parsed.forEach(j => {
       // FILLED email — find existing matching job and archive it
       if (j.filled) {
@@ -1729,7 +2305,26 @@ Rules:
       const id = nextId++;
       newIds.add(id);
       const isOngoing = !Number(j.weeks);
-      const newJob = { id, facility: j.facility||'', title: j.title||'', ward: j.ward||'', location: j.location||'', band: j.band||'', fte: Number(j.fte)||1, hourlyRate: 0, weeks: Number(j.weeks)||0, startDate: j.startDate||'', region: j.region||'Other', recurring: !!j.recurring || (isOngoing && j.region === 'NT'), requirements: j.requirements||'' };
+      // Sanity-check weeks on ingest:
+      // -1 means "length unknown" (parser couldn't find end date, not explicitly ongoing)
+      // 0 means "explicitly ongoing/panel/EOI"
+      // Anything > 52 is capped to -1 (unknown) to catch parser errors
+      let weeksVal = Number(j.weeks);
+      if (isNaN(weeksVal)) weeksVal = -1;
+      const weeksUnknown = weeksVal === -1;
+      const weeksLooksWrong = weeksVal > 52;
+      if (weeksLooksWrong) weeksVal = -1;
+
+      // Sanity-check FTE on ingest — anything > 10 is almost certainly a parser error
+      // (misread hours, a date, or similar). Cap at 10 and the user can edit up if needed.
+      let fteVal = Number(j.fte) || 1;
+      if (fteVal > 10) {
+        console.warn(`FTE ${fteVal} looked wrong for ${j.facility} — ${j.title}, capping to 1`);
+        fteVal = 1;
+      }
+      if (fteVal < 1) fteVal = 1;
+
+      const newJob = { id, facility: j.facility||'', title: j.title||'', ward: j.ward||'', location: j.location||'', band: j.band||'', fte: fteVal, hourlyRate: 0, weeks: weeksVal, startDate: j.startDate||'', region: j.region||'Other', recurring: !!j.recurring || (isOngoing && j.region === 'NT') || weeksLooksWrong, requirements: j.requirements||'' };
       newJob.hourlyRate = autoRate(newJob);
       jobs.push(newJob);
       added++;
@@ -1753,10 +2348,12 @@ Rules:
     document.getElementById('email-input').value = '';
     clearAttachment();
     let statusMsg = '';
-    if (added) statusMsg += `Added ${added} role${added>1?'s':''}`;
-    if (archivedCount) statusMsg += `${added?', a':'A'}rchived ${archivedCount} filled role${archivedCount>1?'s':''}`;
-    setStatus('✓ ' + (statusMsg || 'No changes'), 'success');
-    showToast(statusMsg || 'Nothing to add');
+    if (smartReplacedCount) statusMsg += `Smart-replaced ${smartReplacedCount} existing role${smartReplacedCount>1?'s':''}`;
+    if (added) statusMsg += `${statusMsg?', a':'A'}dded ${added} role${added>1?'s':''}`;
+    if (archivedCount) statusMsg += `${statusMsg?', a':'A'}rchived ${archivedCount} filled/cancelled role${archivedCount>1?'s':''}`;
+    const truncNote = wasTruncated ? ' ⚠ response was truncated — some roles may be missing, consider re-parsing a smaller chunk' : '';
+    setStatus((wasTruncated ? '⚠ ' : '✓ ') + (statusMsg || 'No changes') + truncNote, wasTruncated ? 'error' : 'success');
+    showToast((statusMsg || 'Nothing to add') + (wasTruncated ? ' (truncated)' : ''));
     setTimeout(() => { newIds.clear(); render(); }, 4000);
 
   } catch (e) {
@@ -1772,16 +2369,18 @@ function setStatus(html, type) {
 
 // ── Render ───────────────────────────────────────────────
 function remainingWeeks(j) {
+  if (j.weeks === -1) return 0; // unknown length — don't guess
   const start = parseDate(j.startDate);
   const today = new Date(); today.setHours(0,0,0,0);
   const totalWeeks = j.weeks || (j.region === 'NSW' ? 8 : j.region === 'NT' ? 12 : 52);
-  if (!start) return totalWeeks; // no date — use full value
+  if (!start) return totalWeeks; // no start date — use full value
   if (today < start) return totalWeeks; // not started yet — full value
   const weeksElapsed = Math.floor((today - start) / (7 * 24 * 60 * 60 * 1000));
   const remaining = totalWeeks - weeksElapsed;
   return Math.max(0, remaining);
 }
 function contractValue(j) {
+  if (j.weeks === -1) return 0; // unknown length — no value calculated
   var rw = remainingWeeks(j);
   var hrs = 40 * rw * j.fte;
   if (j.region === 'NSW') return j.hourlyRate * hrs; // commission rate is pure profit
@@ -1797,21 +2396,30 @@ function parseDate(s) {
   return new Date(Number(y), Number(m)-1, Number(d));
 }
 
-// Returns: 'upcoming' | 'active' | 'recurring' | 'expired' | 'unknown'
+// Returns: 'upcoming' | 'active' | 'archived'
+// Regional tabs only show live (active + upcoming). Everything past its window
+// auto-archives to keep the home page clean. The recurring flag is preserved so
+// the archived record keeps context — recurring just doesn't mean "stays visible forever".
 function jobStatus(j) {
   if (j.archived) return 'archived';
   const start = parseDate(j.startDate);
-  if (!start) return 'unknown';
+  if (!start) return 'active'; // ASAP-to-fill
   const today = new Date(); today.setHours(0,0,0,0);
   const defaultWeeks = j.region === 'NSW' ? 8 : j.region === 'NT' ? 12 : 52;
-  const effectiveWeeks = j.weeks || defaultWeeks;
-  const end = new Date(start); end.setDate(end.getDate() + (effectiveWeeks * 7));
+  const effectiveWeeks = j.weeks > 0 ? j.weeks : defaultWeeks;
   if (today < start) return 'upcoming';
-  if (today <= end && remainingWeeks(j) > 0) return 'active';
-  if (j.recurring) return 'recurring';
-  // Auto-archive expired non-recurring jobs
-  if (!j.archived) { j.archived = true; saveJobs(); }
-  return 'archived';
+
+  // Auto-archive once >20% of the contract has elapsed OR it has fully expired.
+  // Applies to recurring roles too — once this specific contract window closes,
+  // we need a fresh email to re-add the opportunity.
+  const remaining = remainingWeeks(j);
+  const pctRemaining = effectiveWeeks > 0 ? (remaining / effectiveWeeks) : 0;
+  if (pctRemaining < 0.8 || remaining <= 0) {
+    if (!j.archived) { j.archived = true; saveJobs(); }
+    return 'archived';
+  }
+
+  return 'active';
 }
 
 const STATUS_CONFIG = {
@@ -1836,6 +2444,17 @@ function restoreJob(id) {
 function updateRate(id, val) {
   const j = jobs.find(x => x.id === id);
   if (j) { j.hourlyRate = parseFloat(val) || 0; saveJobs(); renderMetrics(); renderValues(); }
+}
+
+function updateWeeks(id, val) {
+  const j = jobs.find(x => x.id === id);
+  if (j) { j.weeks = parseFloat(val) || 0; saveJobs(); render(); }
+}
+
+function updateFte(id, val) {
+  const j = jobs.find(x => x.id === id);
+  const n = parseInt(val, 10);
+  if (j && n > 0) { j.fte = n; saveJobs(); render(); }
 }
 
 function removeJob(id) {
@@ -1892,7 +2511,7 @@ function renderMetrics() {
 
 function render() {
   const tbody = document.getElementById('jobs-tbody');
-  const visibleJobs = (activeTab === 'archived'
+  const rawJobs = (activeTab === 'archived'
     ? jobs.filter(j => j.archived)
     : activeTab === 'all'
       ? jobs.filter(j => !j.archived)
@@ -1903,13 +2522,38 @@ function render() {
     return j.facility.toLowerCase().includes(q) || j.title.toLowerCase().includes(q) || j.location.toLowerCase().includes(q);
   });
 
-  // Update tab counts
+  // Collapse identical placements — same facility+ward+title+startDate+band => combined FTE
+  const groupMap = {};
+  rawJobs.forEach(j => {
+    const key = [
+      (j.facility||'').toLowerCase().trim(),
+      (j.ward||'').toLowerCase().trim(),
+      (j.title||'').toLowerCase().trim(),
+      j.startDate||'',
+      (j.band||'').toLowerCase().trim(),
+      j.weeks||0,
+    ].join('|');
+    if (!groupMap[key]) {
+      groupMap[key] = { ...j, _groupedIds: [j.id], _origFte: j.fte };
+    } else {
+      groupMap[key].fte += j.fte;
+      groupMap[key]._groupedIds.push(j.id);
+    }
+  });
+  const visibleJobs = Object.values(groupMap);
+
+  // Update tab counts — only count LIVE roles (active + upcoming), not archived/expired/recurring stale
+  const isLive = j => {
+    if (j.archived) return false;
+    const s = jobStatus(j);
+    return s === 'active' || s === 'upcoming';
+  };
   ['all','QLD','NT','NSW','archived'].forEach(tab => {
     const el = document.getElementById('tc-' + tab);
     if (!el) return;
-    if (tab === 'all') el.textContent = jobs.filter(j => !j.archived).length;
+    if (tab === 'all') el.textContent = jobs.filter(isLive).length;
     else if (tab === 'archived') el.textContent = jobs.filter(j => j.archived).length;
-    else el.textContent = jobs.filter(j => j.region === tab && !j.archived).length;
+    else el.textContent = jobs.filter(j => j.region === tab && isLive(j)).length;
   });
 
   if (visibleJobs.length === 0) {
@@ -1943,6 +2587,11 @@ function render() {
     const sorted = [...visibleJobs].sort((a,b) => {
       const sa = statusOrder[jobStatus(a)], sb = statusOrder[jobStatus(b)];
       if (sa !== sb) return sa - sb;
+      // ASAP (no start date) always floats ABOVE dated active roles — these need
+      // the fastest candidate communication so they're the top priority to action
+      const aAsap = !a.startDate ? 1 : 0;
+      const bAsap = !b.startDate ? 1 : 0;
+      if (aAsap !== bAsap) return bAsap - aAsap;
       const av = getSortVal(a), bv = getSortVal(b);
       if (av < bv) return sortDir === 'asc' ? -1 : 1;
       if (av > bv) return sortDir === 'asc' ? 1 : -1;
@@ -1981,15 +2630,18 @@ function render() {
       const status = jobStatus(j);
       const sc = STATUS_CONFIG[status];
       const isDimmed = (status === 'expired' || status === 'recurring' || status === 'archived');
-      const totalWks = j.weeks || (j.region === 'NSW' ? 8 : j.region === 'NT' ? 12 : 52);
+      const weeksUnknown = j.weeks === -1;
+      const totalWks = j.weeks > 0 ? j.weeks : (j.region === 'NSW' ? 8 : j.region === 'NT' ? 12 : 52);
       const remWks = remainingWeeks(j);
       const isOngoingQLD = j.weeks === 0 && j.region !== 'NSW' && j.region !== 'NT';
-      const contractLen = isOngoingQLD
-        ? 'Ongoing'
-        : remWks < totalWks
-          ? `${remWks}w left / ${totalWks}w total`
-          : `${totalWks}w / ${(totalWks * 40).toLocaleString()}hrs`;
-      const badgeClass = totalWks <= 4 ? 'badge-amber' : totalWks <= 12 ? 'badge-blue' : 'badge-green';
+      const contractLen = weeksUnknown
+        ? '⚠ No end date'
+        : isOngoingQLD
+          ? 'Ongoing'
+          : remWks < totalWks
+            ? `${remWks}w left / ${totalWks}w total`
+            : `${totalWks}w / ${(totalWks * 40).toLocaleString()}hrs`;
+      const badgeClass = weeksUnknown ? 'badge-amber' : totalWks <= 4 ? 'badge-amber' : totalWks <= 12 ? 'badge-blue' : 'badge-green';
       const dimStyle = isDimmed ? 'opacity:0.45;' : '';
 
       let divider = '';
@@ -2037,9 +2689,9 @@ function render() {
         <td style="white-space:normal;word-wrap:break-word;">${esc(j.title)}</td>
         <td>${esc(j.location)}</td>
         <td style="white-space:normal;word-wrap:break-word;font-size:12px;">${esc(j.band)}</td>
-        <td style="text-align:center; font-weight:500;">${j.fte}</td>
-        <td style="font-family:'DM Mono',monospace;font-size:12px;">${esc(j.startDate||'—')}</td>
-        <td><span class="badge ${badgeClass}">${contractLen}</span></td>
+        <td title="Click to edit FTE" style="cursor:pointer;text-align:center; font-weight:500;" data-editftid="${j.id}">${j.fte}</td>
+        <td style="font-family:'DM Mono',monospace;font-size:12px;">${j.startDate ? esc(j.startDate) : '<span style="background:#FCE4E4;color:#A82424;padding:2px 8px;border-radius:99px;font-weight:600;font-family:inherit;font-size:11px;">⚡ ASAP</span>'}</td>
+        <td title="Click to edit weeks" style="cursor:pointer;" data-editweeksid="${j.id}"><span class="badge ${badgeClass}">${contractLen}</span></td>
         <td>
           <div class="rate-wrap">
             <span class="rate-prefix">$</span>
@@ -2059,8 +2711,8 @@ function render() {
           </button>`;
         })()}</td>
         <td>${j.archived
-          ? `<button class="btn-icon" data-restoreid="${j.id}" title="Restore" style="font-size:11px;">↩</button>`
-          : `<button class="btn-icon" data-removeid="${j.id}" title="Archive">✕</button>`
+          ? `<button class="btn-icon" data-restoreid="${(j._groupedIds||[j.id]).join(',')}" title="Restore${j._groupedIds && j._groupedIds.length>1 ? ' all '+j._groupedIds.length+' placements' : ''}" style="font-size:11px;">↩</button>`
+          : `<button class="btn-icon" data-removeid="${(j._groupedIds||[j.id]).join(',')}" title="Archive${j._groupedIds && j._groupedIds.length>1 ? ' all '+j._groupedIds.length+' placements' : ''}">✕</button>`
         }</td>
       </tr>${detailsRow}`;
     }).join('');
@@ -2083,6 +2735,74 @@ function exportCSV() {
   a.download = 'vacant_jobs_' + new Date().toISOString().slice(0,10) + '.csv';
   a.click();
   showToast('CSV exported');
+}
+
+function exportRolesXlsx() {
+  // Rebuild the same grouping as renderRoles so the export matches what's on screen
+  const activeOnly = jobs.filter(j => {
+    if (j.archived) return false;
+    if (j.region !== 'NSW') return false;
+    const s = jobStatus(j);
+    return s === 'active' || s === 'upcoming';
+  });
+
+  if (activeOnly.length === 0) { showToast('No active NSW roles to export'); return; }
+
+  const groupMap = {};
+  activeOnly.forEach(j => {
+    const key = [
+      (j.facility||'').toLowerCase().trim(),
+      (j.ward||'').toLowerCase().trim(),
+      (j.title||'').toLowerCase().trim(),
+    ].join('|');
+    if (!groupMap[key]) {
+      groupMap[key] = {
+        facility: j.facility, ward: j.ward, title: j.title,
+        location: j.location, region: j.region,
+        bands: new Set(), totalFte: 0, placementCount: 0,
+        dates: [], totalValue: 0,
+      };
+    }
+    const g = groupMap[key];
+    g.bands.add(j.band || '-');
+    g.totalFte += j.fte;
+    g.placementCount += 1;
+    if (j.startDate) g.dates.push(j.startDate);
+    g.totalValue += contractValue(j);
+  });
+
+  const parseAus2 = s => { const p = (s||'').split('/').map(Number); return p.length === 3 ? new Date(p[2], p[1]-1, p[0]).getTime() : 0; };
+
+  const groups = Object.values(groupMap).sort((a,b) => b.totalValue - a.totalValue);
+
+  const data = groups.map(g => {
+    const sortedDates = g.dates.slice().sort((a,b) => parseAus2(a) - parseAus2(b));
+    return {
+      'Region': g.region || '',
+      'Facility': g.facility,
+      'Ward': g.ward,
+      'Job Title': g.title,
+      'Location': g.location,
+      'Band(s)': [...g.bands].join(', '),
+      'Total FTE': g.totalFte,
+      'Earliest Start': sortedDates[0] || '',
+      'Latest Start': sortedDates[sortedDates.length-1] || '',
+      'Total Contract Value': Math.round(g.totalValue),
+    };
+  });
+
+  const ws = XLSX.utils.json_to_sheet(data);
+
+  // Column widths
+  ws['!cols'] = [
+    {wch:8}, {wch:30}, {wch:22}, {wch:22}, {wch:22},
+    {wch:18}, {wch:10}, {wch:14}, {wch:14}, {wch:18}
+  ];
+
+  const wb = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb, ws, 'NSW Roles');
+  XLSX.writeFile(wb, 'nsw_roles_' + new Date().toISOString().slice(0,10) + '.xlsx');
+  showToast('NSW roles exported to Excel');
 }
 
 // ── Toast ────────────────────────────────────────────────
