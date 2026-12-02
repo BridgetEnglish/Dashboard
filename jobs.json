@@ -23821,6 +23821,96 @@
       "region": "NT",
       "recurring": false,
       "requirements": "Minimum 2 years' experience in a relevant nursing area, with cannulation/vascular access skills, patient monitoring and emergency response. Assists radiologists in interventional procedures (biopsies, spinal injections). Hours Mon-Fri 0830-1636."
+    },
+    {
+      "id": 1547,
+      "facility": "Wadeye Hospital",
+      "title": "Registered Nurse",
+      "ward": "Primary Health Care",
+      "location": "Wadeye, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 6,
+      "startDate": "18/12/2026",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Position 23860. Urgent Christmas cover; no specific clinical requirements stated."
+    },
+    {
+      "id": 1548,
+      "facility": "Palumpa Hospital",
+      "title": "Registered Nurse",
+      "ward": "Primary Health Care",
+      "location": "Palumpa, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 0,
+      "startDate": "16/12/2026",
+      "region": "NT",
+      "recurring": true,
+      "requirements": "Position 29457. Ongoing vacancy; no specific clinical requirements stated."
+    },
+    {
+      "id": 1549,
+      "facility": "Umbakumba Hospital",
+      "title": "Registered Nurse",
+      "ward": "Primary Health Care",
+      "location": "Umbakumba, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 9,
+      "startDate": "20/11/2026",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Position 18578. Urgent Christmas cover; no specific clinical requirements stated."
+    },
+    {
+      "id": 1550,
+      "facility": "Julanimawu Hospital",
+      "title": "Registered Nurse",
+      "ward": "Primary Health Care",
+      "location": "Julanimawu, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 26,
+      "startDate": "19/12/2026",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Position 26307. Urgent Christmas cover; no specific clinical requirements stated."
+    },
+    {
+      "id": 1551,
+      "facility": "Adelaide River Hospital",
+      "title": "Registered Nurse",
+      "ward": "Primary Health Care",
+      "location": "Adelaide River, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 2,
+      "startDate": "24/12/2026",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Position 38337. Urgent Christmas cover; no specific clinical requirements stated."
+    },
+    {
+      "id": 1552,
+      "facility": "Borroloola Hospital",
+      "title": "Registered Nurse",
+      "ward": "Primary Health Care",
+      "location": "Borroloola, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 6,
+      "startDate": "21/12/2026",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Position 11191. Urgent Christmas cover; no specific clinical requirements stated."
     }
   ],
   "contacts": [
@@ -24013,7 +24103,17 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "jobCount": 4
+    },
+    {
+      "email": "Brooke.Makarounas@nt.gov.au",
+      "name": "Brooke Makarounas",
+      "role": "A/Resource Coordinator Nursing",
+      "org": "NT Health - Population and Primary Health Care, Top End Region",
+      "phone": "08 89227183",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "jobCount": 6
     }
   ],
-  "nextId": 1547
+  "nextId": 1553
 }
