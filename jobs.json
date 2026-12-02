@@ -21020,7 +21020,8 @@
       "startDate": "",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN2 and above"
+      "requirements": "RN2 and above",
+      "archived": true
     },
     {
       "id": 1363,
@@ -21035,7 +21036,8 @@
       "startDate": "",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN2 and above"
+      "requirements": "RN2 and above",
+      "archived": true
     },
     {
       "id": 1364,
@@ -21050,7 +21052,8 @@
       "startDate": "",
       "region": "NSW",
       "recurring": false,
-      "requirements": ""
+      "requirements": "",
+      "archived": true
     },
     {
       "id": 1365,
@@ -21065,7 +21068,8 @@
       "startDate": "",
       "region": "NSW",
       "recurring": false,
-      "requirements": ""
+      "requirements": "",
+      "archived": true
     },
     {
       "id": 1366,
@@ -23911,6 +23915,36 @@
       "region": "NT",
       "recurring": false,
       "requirements": "Position 11191. Urgent Christmas cover; no specific clinical requirements stated."
+    },
+    {
+      "id": 1553,
+      "facility": "Milton Hospital",
+      "title": "Registered Nurse",
+      "ward": "General",
+      "location": "Milton, NSW",
+      "band": "RN/M2",
+      "fte": 4,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "RN2 and above, available for all shifts. Classification listed as RN & EEN."
+    },
+    {
+      "id": 1554,
+      "facility": "Milton Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Milton, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "RN2 and above with emergency department experience, available for all shifts."
     }
   ],
   "contacts": [
@@ -24051,8 +24085,8 @@
       "org": "Illawarra Shoalhaven Local Health District",
       "phone": "",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "jobCount": 3
+      "lastSeen": "2026-12-02",
+      "jobCount": 5
     },
     {
       "email": "bree.mclean@health.nsw.gov.au",
@@ -24115,5 +24149,5 @@
       "jobCount": 6
     }
   ],
-  "nextId": 1553
+  "nextId": 1555
 }
