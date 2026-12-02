@@ -9128,7 +9128,8 @@
       "startDate": "17/12/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal."
+      "requirements": "Recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal.",
+      "archived": true
     },
     {
       "id": 602,
@@ -9143,7 +9144,8 @@
       "startDate": "14/01/2027",
       "region": "NT",
       "recurring": true,
-      "requirements": "Recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal."
+      "requirements": "Recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal.",
+      "archived": true
     },
     {
       "id": 603,
@@ -9158,7 +9160,8 @@
       "startDate": "",
       "region": "NT",
       "recurring": true,
-      "requirements": "Recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal."
+      "requirements": "Recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal.",
+      "archived": true
     },
     {
       "id": 604,
@@ -11085,7 +11088,8 @@
       "startDate": "17/12/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Cardio competent, min 2 years experience in general medical/surgical nursing in acute setting. Experience with cognitively impaired patients, delirium, stroke and cardiac patients desirable"
+      "requirements": "Cardio competent, min 2 years experience in general medical/surgical nursing in acute setting. Experience with cognitively impaired patients, delirium, stroke and cardiac patients desirable",
+      "archived": true
     },
     {
       "id": 725,
@@ -11100,7 +11104,8 @@
       "startDate": "23/11/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Chemo competency, cannulation skills. Min 2 years clinical experience in oncology. Hours Mon-Fri 0800-1630"
+      "requirements": "Chemo competency, cannulation skills. Min 2 years clinical experience in oncology. Hours Mon-Fri 0800-1630",
+      "archived": true
     },
     {
       "id": 726,
@@ -11115,7 +11120,8 @@
       "startDate": "17/12/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Recognised qualification in midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal"
+      "requirements": "Recognised qualification in midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal",
+      "archived": true
     },
     {
       "id": 727,
@@ -11130,7 +11136,8 @@
       "startDate": "",
       "region": "NT",
       "recurring": false,
-      "requirements": "Min 2 years experience in radiology nursing. Vascular access/cannulation skills, patient monitoring, assist in interventional procedures. Hours Mon-Fri 0830-1636"
+      "requirements": "Min 2 years experience in radiology nursing. Vascular access/cannulation skills, patient monitoring, assist in interventional procedures. Hours Mon-Fri 0830-1636",
+      "archived": true
     },
     {
       "id": 728,
@@ -11145,7 +11152,8 @@
       "startDate": "17/12/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Cardio competent, min 2 years experience in general medical/surgical nursing in acute setting"
+      "requirements": "Cardio competent, min 2 years experience in general medical/surgical nursing in acute setting",
+      "archived": true
     },
     {
       "id": 729,
@@ -11160,7 +11168,8 @@
       "startDate": "19/11/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Post-graduate qualification in Operating Theatre Nursing and/or 2 years equivalent clinical experience. Anaesthetics and recovery skills required"
+      "requirements": "Post-graduate qualification in Operating Theatre Nursing and/or 2 years equivalent clinical experience. Anaesthetics and recovery skills required",
+      "archived": true
     },
     {
       "id": 730,
@@ -11175,7 +11184,8 @@
       "startDate": "23/11/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Chemo competency, cannulation skills. Min 2 years clinical experience in oncology. Hours Mon-Fri 0800-1630"
+      "requirements": "Chemo competency, cannulation skills. Min 2 years clinical experience in oncology. Hours Mon-Fri 0800-1630",
+      "archived": true
     },
     {
       "id": 731,
@@ -11190,7 +11200,8 @@
       "startDate": "01/02/2027",
       "region": "NT",
       "recurring": true,
-      "requirements": "Recognised qualification in midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal"
+      "requirements": "Recognised qualification in midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal",
+      "archived": true
     },
     {
       "id": 732,
@@ -12212,7 +12223,8 @@
       "startDate": "14/12/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Must hold recognised Post-Graduate qualification in Emergency Care Nursing and/or 2 years equivalent clinical experience. Resus and triage skilled required, ventilator competency preferred."
+      "requirements": "Must hold recognised Post-Graduate qualification in Emergency Care Nursing and/or 2 years equivalent clinical experience. Resus and triage skilled required, ventilator competency preferred.",
+      "archived": true
     },
     {
       "id": 796,
@@ -12227,7 +12239,8 @@
       "startDate": "17/12/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Minimum 2 years' experience in General Medical/surgical nursing in acute setting. Experience working with cognitively impaired patients, delirium, stroke and cardiac patients required, cardio competency desirable."
+      "requirements": "Minimum 2 years' experience in General Medical/surgical nursing in acute setting. Experience working with cognitively impaired patients, delirium, stroke and cardiac patients required, cardio competency desirable.",
+      "archived": true
     },
     {
       "id": 797,
@@ -12242,7 +12255,8 @@
       "startDate": "17/12/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Must hold recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal."
+      "requirements": "Must hold recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal.",
+      "archived": true
     },
     {
       "id": 798,
@@ -12257,7 +12271,8 @@
       "startDate": "01/02/2027",
       "region": "NT",
       "recurring": true,
-      "requirements": "Must hold recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal."
+      "requirements": "Must hold recognised qualification in Midwifery and/or 2 years clinical experience. Must be able to work in birthing suite, antenatal and post-natal.",
+      "archived": true
     },
     {
       "id": 799,
@@ -12272,7 +12287,8 @@
       "startDate": "23/11/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "2 years clinical experience required. Chemo competency and cannulation skills essential. Monday to Friday 0800-1630."
+      "requirements": "2 years clinical experience required. Chemo competency and cannulation skills essential. Monday to Friday 0800-1630.",
+      "archived": true
     },
     {
       "id": 800,
@@ -12287,7 +12303,8 @@
       "startDate": "",
       "region": "NT",
       "recurring": false,
-      "requirements": "Minimum 2 years' experience in relevant nursing area. Skills in vascular access/cannulation, patient monitoring/obs, emergency response, and assisting in interventional procedures (biopsies, spinal injections). Monday-Friday 08:30-16:36."
+      "requirements": "Minimum 2 years' experience in relevant nursing area. Skills in vascular access/cannulation, patient monitoring/obs, emergency response, and assisting in interventional procedures (biopsies, spinal injections). Monday-Friday 08:30-16:36.",
+      "archived": true
     },
     {
       "id": 801,
@@ -12302,7 +12319,8 @@
       "startDate": "06/12/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "2 years' experience in General Medical/Surgical nursing in acute setting. Ability to work across wards."
+      "requirements": "2 years' experience in General Medical/Surgical nursing in acute setting. Ability to work across wards.",
+      "archived": true
     },
     {
       "id": 802,
@@ -12317,7 +12335,8 @@
       "startDate": "19/11/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Must hold recognised Post-Graduate qualification in Operating Theatre Nursing and/or 2 years equivalent clinical experience. Anaesthetics and Recovery skills required."
+      "requirements": "Must hold recognised Post-Graduate qualification in Operating Theatre Nursing and/or 2 years equivalent clinical experience. Anaesthetics and Recovery skills required.",
+      "archived": true
     },
     {
       "id": 803,
@@ -23741,6 +23760,67 @@
       "region": "QLD",
       "recurring": false,
       "requirements": "Min 3 years midwifery experience, ALS, FSEP, CTG, advanced neonatal resus, advanced MEP (or equivalent), recent birthing experience. Epidural competency highly desirable."
+    },
+    {
+      "id": 1543,
+      "facility": "Alice Springs Hospital",
+      "title": "Registered Nurse",
+      "ward": "Medical West",
+      "location": "Alice Springs, NT",
+      "band": "RN 2.1",
+      "fte": 1,
+      "hourlyRate": 53.5,
+      "weeks": 6,
+      "startDate": "17/12/2026",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Minimum 2 years' experience in general medical/surgical nursing in an acute setting.",
+      "archived": true
+    },
+    {
+      "id": 1544,
+      "facility": "Alice Springs Hospital",
+      "title": "Registered Nurse",
+      "ward": "Oncology",
+      "location": "Alice Springs, NT",
+      "band": "RN 2.1",
+      "fte": 1,
+      "hourlyRate": 53.5,
+      "weeks": 6,
+      "startDate": "10/12/2026",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Minimum 2 years' clinical experience in oncology, chemotherapy competency and cannulation skills. Hours Monday to Friday 0800-1630."
+    },
+    {
+      "id": 1545,
+      "facility": "Alice Springs Hospital",
+      "title": "Registered Nurse",
+      "ward": "Pool",
+      "location": "Alice Springs, NT",
+      "band": "RN 2.1",
+      "fte": 2,
+      "hourlyRate": 53.5,
+      "weeks": 8,
+      "startDate": "06/12/2026",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Minimum 2 years' experience in general medical/surgical nursing in an acute setting, with the ability to work across wards."
+    },
+    {
+      "id": 1546,
+      "facility": "Alice Springs Hospital",
+      "title": "Registered Nurse",
+      "ward": "Radiology",
+      "location": "Alice Springs, NT",
+      "band": "RN 3.1",
+      "fte": 1,
+      "hourlyRate": 73.73,
+      "weeks": 12,
+      "startDate": "",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Minimum 2 years' experience in a relevant nursing area, with cannulation/vascular access skills, patient monitoring and emergency response. Assists radiologists in interventional procedures (biopsies, spinal injections). Hours Mon-Fri 0830-1636."
     }
   ],
   "contacts": [
@@ -23923,7 +24003,17 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "jobCount": 51
+    },
+    {
+      "email": "Rachel.Bennion@nt.gov.au",
+      "name": "Rachel Bennion",
+      "role": "Agency Engagement Officer",
+      "org": "Central Australia Health",
+      "phone": "08 8951 7017",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "jobCount": 4
     }
   ],
-  "nextId": 1543
+  "nextId": 1547
 }
