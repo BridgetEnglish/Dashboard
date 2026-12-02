@@ -21700,7 +21700,23 @@
       "startDate": "14/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Mental Health Community experience; current AHPRA registration (expiry 31 May 2027); mandatory drivers licence, general criminal history check, immunisation evidence and current CQHHS mandatory training; must agree to 8-hour shifts."
+      "requirements": "Mental Health Community experience; current AHPRA registration (expiry 31 May 2027); mandatory drivers licence, general criminal history check, immunisation evidence and current CQHHS mandatory training; must agree to 8-hour shifts.",
+      "archived": true
+    },
+    {
+      "id": 1424,
+      "facility": "Central Queensland Hospital and Health Service",
+      "title": "Clinical Nurse – Intake Clinician",
+      "ward": "Rockhampton Mental Health Forensic Team",
+      "location": "Rockhampton, QLD",
+      "band": "CN NG6",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 0,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Queensland mental health experience completing assessments in a watchhouse/court liaison setting (not suitable for inpatient-only experience). Current AHPRA registration (expiry 31/05/2027), mandatory driver's licence, general criminal history check, current immunisations, and all CQHHS mandatory training and compliance documents."
     }
   ],
   "contacts": [
@@ -21782,7 +21798,7 @@
       "phone": "(07) 4920 7290",
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-02",
-      "jobCount": 25
+      "jobCount": 26
     },
     {
       "email": "Kiran.Pandit@health.nsw.gov.au",
@@ -21885,5 +21901,5 @@
       "jobCount": 26
     }
   ],
-  "nextId": 1424
+  "nextId": 1425
 }
