@@ -6243,7 +6243,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Adult - Community experience required."
+      "requirements": "Adult - Community experience required.",
+      "archived": true
     },
     {
       "id": 427,
@@ -8430,7 +8431,8 @@
       "startDate": "03/08/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Inpatients mental health experience."
+      "requirements": "Inpatients mental health experience.",
+      "archived": true
     },
     {
       "id": 567,
@@ -8445,7 +8447,8 @@
       "startDate": "03/08/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Inpatients mental health experience."
+      "requirements": "Inpatients mental health experience.",
+      "archived": true
     },
     {
       "id": 568,
@@ -8460,7 +8463,8 @@
       "startDate": "17/08/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Inpatients mental health experience."
+      "requirements": "Inpatients mental health experience.",
+      "archived": true
     },
     {
       "id": 569,
@@ -9455,7 +9459,8 @@
       "startDate": "29/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Will accept limited ED experience without ALS or Triage. Resuscitation, IV Cannulation, Emergency, Rural Nursing. MANDATORY: Aged Care Check and Police Check"
+      "requirements": "Will accept limited ED experience without ALS or Triage. Resuscitation, IV Cannulation, Emergency, Rural Nursing. MANDATORY: Aged Care Check and Police Check",
+      "archived": true
     },
     {
       "id": 633,
@@ -9981,7 +9986,8 @@
       "startDate": "23/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Resuscitation, IV Cannulation, Emergency and Rural Nursing. Limited ED experience accepted. MANDATORY Aged Care Check and Police Check"
+      "requirements": "Resuscitation, IV Cannulation, Emergency and Rural Nursing. Limited ED experience accepted. MANDATORY Aged Care Check and Police Check",
+      "archived": true
     },
     {
       "id": 666,
@@ -9996,7 +10002,8 @@
       "startDate": "29/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Resuscitation, IV Cannulation, Emergency and Rural Nursing. Limited ED experience accepted. MANDATORY Aged Care Check and Police Check"
+      "requirements": "Resuscitation, IV Cannulation, Emergency and Rural Nursing. Limited ED experience accepted. MANDATORY Aged Care Check and Police Check",
+      "archived": true
     },
     {
       "id": 667,
@@ -10427,7 +10434,8 @@
       "startDate": "23/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Emergency and Rural Nursing, Resuscitation, IV Cannulation. MANDATORY: Aged Care Check and Police Check. Limited ED experience accepted, no ALS or Triage required."
+      "requirements": "Emergency and Rural Nursing, Resuscitation, IV Cannulation. MANDATORY: Aged Care Check and Police Check. Limited ED experience accepted, no ALS or Triage required.",
+      "archived": true
     },
     {
       "id": 694,
@@ -10442,7 +10450,8 @@
       "startDate": "29/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Emergency and Rural Nursing, Resuscitation, IV Cannulation. MANDATORY: Aged Care Check and Police Check. Limited ED experience accepted, no ALS or Triage required."
+      "requirements": "Emergency and Rural Nursing, Resuscitation, IV Cannulation. MANDATORY: Aged Care Check and Police Check. Limited ED experience accepted, no ALS or Triage required.",
+      "archived": true
     },
     {
       "id": 695,
@@ -11074,7 +11083,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Drivers Licence required"
+      "requirements": "Drivers Licence required",
+      "archived": true
     },
     {
       "id": 736,
@@ -11537,7 +11547,8 @@
       "startDate": "23/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Resuscitation, IV Cannulation, Emergency, Rural Nursing. Will accept limited ED experience without ALS or Triage. MANDATORY Aged Care Check and Police Check."
+      "requirements": "Resuscitation, IV Cannulation, Emergency, Rural Nursing. Will accept limited ED experience without ALS or Triage. MANDATORY Aged Care Check and Police Check.",
+      "archived": true
     },
     {
       "id": 765,
@@ -11552,7 +11563,8 @@
       "startDate": "29/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Resuscitation, IV Cannulation, Emergency, Rural Nursing. Will accept limited ED experience without ALS or Triage. MANDATORY Aged Care Check and Police Check."
+      "requirements": "Resuscitation, IV Cannulation, Emergency, Rural Nursing. Will accept limited ED experience without ALS or Triage. MANDATORY Aged Care Check and Police Check.",
+      "archived": true
     },
     {
       "id": 766,
@@ -11790,7 +11802,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Acute Care Team, Adult Mental Health, Triage"
+      "requirements": "Acute Care Team, Adult Mental Health, Triage",
+      "archived": true
     },
     {
       "id": 781,
@@ -11805,7 +11818,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": ""
+      "requirements": "",
+      "archived": true
     },
     {
       "id": 782,
@@ -11820,7 +11834,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": ""
+      "requirements": "",
+      "archived": true
     },
     {
       "id": 783,
@@ -11835,7 +11850,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": ""
+      "requirements": "",
+      "archived": true
     },
     {
       "id": 784,
@@ -11850,7 +11866,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": ""
+      "requirements": "",
+      "archived": true
     },
     {
       "id": 785,
@@ -11865,7 +11882,8 @@
       "startDate": "15/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": ""
+      "requirements": "",
+      "archived": true
     },
     {
       "id": 786,
@@ -11992,7 +12010,8 @@
       "startDate": "29/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Limited ED experience accepted without ALS or triage. Resuscitation, IV cannulation, emergency and rural nursing. Aged Care Check and Police Check mandatory."
+      "requirements": "Limited ED experience accepted without ALS or triage. Resuscitation, IV cannulation, emergency and rural nursing. Aged Care Check and Police Check mandatory.",
+      "archived": true
     },
     {
       "id": 794,
@@ -13326,7 +13345,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Case Management"
+      "requirements": "Case Management",
+      "archived": true
     },
     {
       "id": 881,
@@ -13341,7 +13361,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Case Management"
+      "requirements": "Case Management",
+      "archived": true
     },
     {
       "id": 882,
@@ -13356,7 +13377,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Child and Youth Mental Health"
+      "requirements": "Child and Youth Mental Health",
+      "archived": true
     },
     {
       "id": 883,
@@ -13371,7 +13393,8 @@
       "startDate": "30/11/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Intake"
+      "requirements": "Intake",
+      "archived": true
     },
     {
       "id": 884,
@@ -13610,7 +13633,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Community Mental Health - located at Sterling Place - Bolsover Street - not on Rockhampton Hospital Campus"
+      "requirements": "Community Mental Health - located at Sterling Place - Bolsover Street - not on Rockhampton Hospital Campus",
+      "archived": true
     },
     {
       "id": 899,
@@ -13625,7 +13649,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Community Mental Health - located at Sterling Place - Bolsover Street - not on Rockhampton Hospital Campus"
+      "requirements": "Community Mental Health - located at Sterling Place - Bolsover Street - not on Rockhampton Hospital Campus",
+      "archived": true
     },
     {
       "id": 900,
@@ -13640,7 +13665,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "ALS or Triage, Resuscitation, IV Cannulation. Emergency, Rural Nursing. MANDATORY - Aged Care Check Police Check"
+      "requirements": "ALS or Triage, Resuscitation, IV Cannulation. Emergency, Rural Nursing. MANDATORY - Aged Care Check Police Check",
+      "archived": true
     },
     {
       "id": 901,
@@ -13879,7 +13905,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "ALS or Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing. MANDATORY - Aged Care Check Police Check"
+      "requirements": "ALS or Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing. MANDATORY - Aged Care Check Police Check",
+      "archived": true
     },
     {
       "id": 916,
@@ -19816,7 +19843,8 @@
       "startDate": "30/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, Advanced Neonatal Resuscitation, Ante/Post Natal care, Birth Suite experience required"
+      "requirements": "Maternity experience, Advanced Neonatal Resuscitation, Ante/Post Natal care, Birth Suite experience required",
+      "archived": true
     },
     {
       "id": 1299,
@@ -19831,7 +19859,8 @@
       "startDate": "14/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, Advanced Neonatal Resuscitation, Ante/Post Natal care, Birth Suite experience required"
+      "requirements": "Maternity experience, Advanced Neonatal Resuscitation, Ante/Post Natal care, Birth Suite experience required",
+      "archived": true
     },
     {
       "id": 1300,
@@ -19862,7 +19891,8 @@
       "startDate": "30/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, Advanced Neonatal Resus, Ante/Post Natal, Birth Suite, IV Cannulation. Driver's licence required."
+      "requirements": "Maternity experience, Advanced Neonatal Resus, Ante/Post Natal, Birth Suite, IV Cannulation. Driver's licence required.",
+      "archived": true
     },
     {
       "id": 1302,
@@ -19877,7 +19907,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, Advanced Neonatal Resus, Ante/Post Natal, Birth Suite, IV Cannulation. Driver's licence required."
+      "requirements": "Maternity experience, Advanced Neonatal Resus, Ante/Post Natal, Birth Suite, IV Cannulation. Driver's licence required.",
+      "archived": true
     },
     {
       "id": 1303,
@@ -19892,7 +19923,8 @@
       "startDate": "21/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, Advanced Neonatal Resus, Ante/Post Natal, Birth Suite, IV Cannulation. Driver's licence required."
+      "requirements": "Maternity experience, Advanced Neonatal Resus, Ante/Post Natal, Birth Suite, IV Cannulation. Driver's licence required.",
+      "archived": true
     },
     {
       "id": 1304,
@@ -19907,7 +19939,8 @@
       "startDate": "30/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, Advanced Neonatal Resus, Ante/Post Natal, Birth Suite, IV Cannulation. Driver's licence required."
+      "requirements": "Maternity experience, Advanced Neonatal Resus, Ante/Post Natal, Birth Suite, IV Cannulation. Driver's licence required.",
+      "archived": true
     },
     {
       "id": 1305,
@@ -19968,7 +20001,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory."
+      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory.",
+      "archived": true
     },
     {
       "id": 1309,
@@ -19983,7 +20017,8 @@
       "startDate": "14/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory."
+      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory.",
+      "archived": true
     },
     {
       "id": 1310,
@@ -19998,7 +20033,8 @@
       "startDate": "21/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory."
+      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory.",
+      "archived": true
     },
     {
       "id": 1311,
@@ -20013,7 +20049,8 @@
       "startDate": "21/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory."
+      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory.",
+      "archived": true
     },
     {
       "id": 1312,
@@ -20028,7 +20065,8 @@
       "startDate": "21/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory."
+      "requirements": "Advanced Life Support, Triage, Resuscitation, IV Cannulation, Emergency, Rural Nursing, Medical, Aged Care experience. Nurse on call required. Aged Care Check mandatory.",
+      "archived": true
     },
     {
       "id": 1313,
@@ -20059,7 +20097,8 @@
       "startDate": "30/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "MGP/caseload midwifery experience with continuity of care across antenatal, labour/birth, and postnatal. Advanced Neonatal Resus, antenatal education. On-call 24/7, driver's licence required."
+      "requirements": "MGP/caseload midwifery experience with continuity of care across antenatal, labour/birth, and postnatal. Advanced Neonatal Resus, antenatal education. On-call 24/7, driver's licence required.",
+      "archived": true
     },
     {
       "id": 1315,
@@ -20074,7 +20113,8 @@
       "startDate": "30/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "MGP/caseload midwifery experience with continuity of care across antenatal, labour/birth, and postnatal. Advanced Neonatal Resus, antenatal education. On-call 24/7, driver's licence required."
+      "requirements": "MGP/caseload midwifery experience with continuity of care across antenatal, labour/birth, and postnatal. Advanced Neonatal Resus, antenatal education. On-call 24/7, driver's licence required.",
+      "archived": true
     },
     {
       "id": 1316,
@@ -20089,7 +20129,8 @@
       "startDate": "21/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "ALS, PALS highly desirable, triage, IV cannulation, rural nursing and aged care experience required"
+      "requirements": "ALS, PALS highly desirable, triage, IV cannulation, rural nursing and aged care experience required",
+      "archived": true
     },
     {
       "id": 1317,
@@ -21717,6 +21758,351 @@
       "region": "QLD",
       "recurring": false,
       "requirements": "Queensland mental health experience completing assessments in a watchhouse/court liaison setting (not suitable for inpatient-only experience). Current AHPRA registration (expiry 31/05/2027), mandatory driver's licence, general criminal history check, current immunisations, and all CQHHS mandatory training and compliance documents."
+    },
+    {
+      "id": 1425,
+      "facility": "Baralaba MPHS",
+      "title": "Registered Nurse",
+      "ward": "MPHS",
+      "location": "Baralaba, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 4,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "ALS, PALS (highly desirable), triage skills. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1426,
+      "facility": "Biloela Hospital",
+      "title": "Registered Midwife",
+      "ward": "Maternity",
+      "location": "Biloela, QLD",
+      "band": "RM Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 2,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Antenatal, postnatal, labour and birth care experience; works 24/7 roster with dedicated days off. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1427,
+      "facility": "Biloela Hospital",
+      "title": "Clinical Midwife",
+      "ward": "Maternity",
+      "location": "Biloela, QLD",
+      "band": "CM Grade 6",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 9,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1428,
+      "facility": "Blackwater MPHS",
+      "title": "Registered Nurse",
+      "ward": "MPHS",
+      "location": "Blackwater, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 8,
+      "startDate": "07/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "ALS, triage, resuscitation, IV cannulation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1429,
+      "facility": "Blackwater MPHS",
+      "title": "Registered Nurse",
+      "ward": "MPHS",
+      "location": "Blackwater, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 7,
+      "startDate": "14/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "ALS, triage, resuscitation, IV cannulation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1430,
+      "facility": "Blackwater MPHS",
+      "title": "Registered Nurse",
+      "ward": "MPHS",
+      "location": "Blackwater, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 2,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "ALS, triage, resuscitation, IV cannulation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1431,
+      "facility": "Blackwater MPHS",
+      "title": "Registered Nurse",
+      "ward": "MPHS",
+      "location": "Blackwater, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 3,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "ALS, triage, resuscitation, IV cannulation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1432,
+      "facility": "Blackwater MPHS",
+      "title": "Registered Nurse",
+      "ward": "MPHS",
+      "location": "Blackwater, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 6,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "ALS, triage, resuscitation, IV cannulation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1433,
+      "facility": "Gladstone Hospital",
+      "title": "Registered Midwife (Dual Mid)",
+      "ward": "Maternity & Neo Natal Nursery",
+      "location": "Gladstone, QLD",
+      "band": "RM Grade 5",
+      "fte": 2,
+      "hourlyRate": 52.33,
+      "weeks": 5,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Midwifery (dual midwifery/neonatal) experience. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1434,
+      "facility": "Gladstone Hospital",
+      "title": "Registered Midwife (Dual Mid)",
+      "ward": "Maternity & Neo Natal Nursery",
+      "location": "Gladstone, QLD",
+      "band": "RM Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 4,
+      "startDate": "14/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Midwifery (dual midwifery/neonatal) experience. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1435,
+      "facility": "Gladstone Mental Health",
+      "title": "Mental Health Clinical Nurse",
+      "ward": "Case Management",
+      "location": "Gladstone, QLD",
+      "band": "CN Grade 6",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 6,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Mental health clinical experience; drivers licence required for mental health requests. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1436,
+      "facility": "Gladstone Mental Health",
+      "title": "Mental Health Clinical Nurse",
+      "ward": "Intake",
+      "location": "Gladstone, QLD",
+      "band": "CN Grade 6",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 4,
+      "startDate": "14/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Mental health clinical experience; drivers licence required for mental health requests. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1437,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 8,
+      "startDate": "04/01/2027",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1438,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 2,
+      "startDate": "04/01/2027",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1439,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 6,
+      "startDate": "21/01/2027",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1440,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 2,
+      "startDate": "15/02/2027",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1441,
+      "facility": "Rockhampton Hospital",
+      "title": "Clinical Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "CM Grade 6",
+      "fte": 3,
+      "hourlyRate": 52.33,
+      "weeks": 13,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Must have team leader skills and advanced skills. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1442,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "RM Grade 5",
+      "fte": 3,
+      "hourlyRate": 52.33,
+      "weeks": 13,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1443,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "RM Grade 5",
+      "fte": 2,
+      "hourlyRate": 52.33,
+      "weeks": 12,
+      "startDate": "07/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1444,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "RM Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 5,
+      "startDate": "07/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1445,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "RM Grade 5",
+      "fte": 2,
+      "hourlyRate": 52.33,
+      "weeks": 10,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1446,
+      "facility": "Rockhampton Mental Health",
+      "title": "Mental Health Clinical Nurse",
+      "ward": "Forensic Team",
+      "location": "Rockhampton, QLD",
+      "band": "CN Grade 6",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 6,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Forensic mental health experience, Queensland experience; intake/court liaison work. Drivers licence required. Current AHPRA registration and mandatory training required."
+    },
+    {
+      "id": 1447,
+      "facility": "Theodore MPHS",
+      "title": "Registered Nurse",
+      "ward": "MPHS",
+      "location": "Theodore, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 5,
+      "startDate": "18/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "ALS or triage, resuscitation skills. Current AHPRA registration and mandatory training required."
     }
   ],
   "contacts": [
@@ -21798,7 +22184,7 @@
       "phone": "(07) 4920 7290",
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-02",
-      "jobCount": 26
+      "jobCount": 49
     },
     {
       "email": "Kiran.Pandit@health.nsw.gov.au",
@@ -21901,5 +22287,5 @@
       "jobCount": 26
     }
   ],
-  "nextId": 1425
+  "nextId": 1448
 }
