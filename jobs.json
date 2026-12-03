@@ -17785,7 +17785,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Antenatal, Postnatal, Labour ward skills required"
+      "requirements": "Antenatal, Postnatal, Labour ward skills required",
+      "archived": true
     },
     {
       "id": 1153,
