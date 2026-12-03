@@ -17801,7 +17801,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Antenatal, Postnatal, Labour ward skills required"
+      "requirements": "Antenatal, Postnatal, Labour ward skills required",
+      "archived": true
     },
     {
       "id": 1154,
@@ -17816,7 +17817,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Cannulation, Antenatal, Postnatal, Labour Ward skills required"
+      "requirements": "Cannulation, Antenatal, Postnatal, Labour Ward skills required",
+      "archived": true
     },
     {
       "id": 1155,
@@ -17831,7 +17833,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Cannulation, Antenatal, Postnatal, Labour Ward skills required"
+      "requirements": "Cannulation, Antenatal, Postnatal, Labour Ward skills required",
+      "archived": true
     },
     {
       "id": 1156,
@@ -17846,7 +17849,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Antenatal, Postnatal, Labour ward skills required"
+      "requirements": "Antenatal, Postnatal, Labour ward skills required",
+      "archived": true
     },
     {
       "id": 1157,
@@ -17951,7 +17955,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "ALS, Triage, Cannulations, Ventilation skills required"
+      "requirements": "ALS, Triage, Cannulations, Ventilation skills required",
+      "archived": true
     },
     {
       "id": 1164,
@@ -17981,7 +17986,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Cannulation, venepuncture, On-call skills required"
+      "requirements": "Cannulation, venepuncture, On-call skills required",
+      "archived": true
     },
     {
       "id": 1166,
