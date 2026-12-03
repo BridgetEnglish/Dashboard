@@ -24737,6 +24737,21 @@
       "region": "QLD",
       "recurring": false,
       "requirements": "Min 3 years midwifery experience, ALS, FSEP, CTG, advanced neonatal resus, advanced MEP (or equivalent), recent birthing experience. Epidural competency highly desirable."
+    },
+    {
+      "id": 1604,
+      "facility": "Mount Isa Hospital",
+      "title": "Mental Health Clinician",
+      "ward": "Mental Health",
+      "location": "Mount Isa, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 7,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Queensland Health and CIMHA experience, plus Acute Care and Crisis experience. Open to Clinical Nurse (NG6) or Psychologist, Social Worker or Occupational Therapist (HP3); shift work 7:00AM-11:00PM."
     }
   ],
   "contacts": [
@@ -24939,7 +24954,17 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "jobCount": 6
+    },
+    {
+      "email": "NWHHS.MHAOD@health.qld.gov.au",
+      "name": "Maariyah Ramos",
+      "role": "A/Senior Administration Support Officer",
+      "org": "North West Hospital and Health Service",
+      "phone": "07 4744 7103",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "jobCount": 1
     }
   ],
-  "nextId": 1604
+  "nextId": 1605
 }
