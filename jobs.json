@@ -20546,7 +20546,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Must have certificate in Sexual and Reproductive Health and sexual health accreditation within NSW"
+      "requirements": "Must have certificate in Sexual and Reproductive Health and sexual health accreditation within NSW",
+      "archived": true
     },
     {
       "id": 1331,
@@ -20561,7 +20562,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Previous experience with Fresenius 5008S machines"
+      "requirements": "Previous experience with Fresenius 5008S machines",
+      "archived": true
     },
     {
       "id": 1332,
@@ -20576,7 +20578,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy"
+      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy",
+      "archived": true
     },
     {
       "id": 1333,
@@ -20591,7 +20594,8 @@
       "startDate": "11/01/2027",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Recent theatre experience in Anaesthetics/PACU"
+      "requirements": "Recent theatre experience in Anaesthetics/PACU",
+      "archived": true
     },
     {
       "id": 1334,
@@ -20606,7 +20610,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "ED, ALS, triage and resus experience"
+      "requirements": "ED, ALS, triage and resus experience",
+      "archived": true
     },
     {
       "id": 1335,
@@ -20621,7 +20626,8 @@
       "startDate": "14/12/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "ALS and ventilator competent"
+      "requirements": "ALS and ventilator competent",
+      "archived": true
     },
     {
       "id": 1336,
@@ -20636,7 +20642,8 @@
       "startDate": "14/12/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Experience in critical care outreach plus ALS"
+      "requirements": "Experience in critical care outreach plus ALS",
+      "archived": true
     },
     {
       "id": 1337,
@@ -20651,7 +20658,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Experience in critical care outreach plus ALS"
+      "requirements": "Experience in critical care outreach plus ALS",
+      "archived": true
     },
     {
       "id": 1338,
@@ -20666,7 +20674,8 @@
       "startDate": "14/12/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Acute/aged care experience"
+      "requirements": "Acute/aged care experience",
+      "archived": true
     },
     {
       "id": 1339,
@@ -20681,7 +20690,8 @@
       "startDate": "11/01/2027",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Acute/aged care experience"
+      "requirements": "Acute/aged care experience",
+      "archived": true
     },
     {
       "id": 1340,
@@ -20696,7 +20706,8 @@
       "startDate": "14/12/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Acute/aged care experience"
+      "requirements": "Acute/aged care experience",
+      "archived": true
     },
     {
       "id": 1341,
@@ -20711,7 +20722,8 @@
       "startDate": "04/01/2027",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Recent Acute RN Experience"
+      "requirements": "Recent Acute RN Experience",
+      "archived": true
     },
     {
       "id": 1342,
@@ -20726,7 +20738,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Community MH experience"
+      "requirements": "Community MH experience",
+      "archived": true
     },
     {
       "id": 1343,
@@ -20741,7 +20754,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Previous community MH experience"
+      "requirements": "Previous community MH experience",
+      "archived": true
     },
     {
       "id": 1344,
@@ -20756,7 +20770,8 @@
       "startDate": "18/01/2027",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Recent MH inpatient experience"
+      "requirements": "Recent MH inpatient experience",
+      "archived": true
     },
     {
       "id": 1345,
@@ -20771,7 +20786,8 @@
       "startDate": "01/02/2027",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Recent MH inpatient experience"
+      "requirements": "Recent MH inpatient experience",
+      "archived": true
     },
     {
       "id": 1346,
@@ -20786,7 +20802,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Triage, RAN, ALS experience"
+      "requirements": "Triage, RAN, ALS experience",
+      "archived": true
     },
     {
       "id": 1347,
@@ -20801,7 +20818,8 @@
       "startDate": "04/01/2027",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Previous midwifery experience"
+      "requirements": "Previous midwifery experience",
+      "archived": true
     },
     {
       "id": 1348,
@@ -20816,7 +20834,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Nurse Manager experience, Triage, RAN and ALS experience"
+      "requirements": "Nurse Manager experience, Triage, RAN and ALS experience",
+      "archived": true
     },
     {
       "id": 1349,
@@ -20831,7 +20850,8 @@
       "startDate": "11/01/2027",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Recent Aged Care and Acute EN experience"
+      "requirements": "Recent Aged Care and Acute EN experience",
+      "archived": true
     },
     {
       "id": 1350,
@@ -20846,7 +20866,8 @@
       "startDate": "11/01/2027",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Recent Aged Care and Acute EN experience"
+      "requirements": "Recent Aged Care and Acute EN experience",
+      "archived": true
     },
     {
       "id": 1351,
@@ -20861,7 +20882,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Triage, RAN, ALS, Primary Healthcare experience"
+      "requirements": "Triage, RAN, ALS, Primary Healthcare experience",
+      "archived": true
     },
     {
       "id": 1352,
@@ -20876,7 +20898,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, RAN, Aged, ALS, Triage, working across MPS and previous management experience"
+      "requirements": "A&E, Acute, RAN, Aged, ALS, Triage, working across MPS and previous management experience",
+      "archived": true
     },
     {
       "id": 1353,
@@ -20891,7 +20914,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Recent Aged Care and Acute EN experience"
+      "requirements": "Recent Aged Care and Acute EN experience",
+      "archived": true
     },
     {
       "id": 1354,
@@ -20906,7 +20930,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, RAN, Aged, ALS, Triage, working across MPS"
+      "requirements": "A&E, Acute, RAN, Aged, ALS, Triage, working across MPS",
+      "archived": true
     },
     {
       "id": 1355,
@@ -20921,7 +20946,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)"
+      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)",
+      "archived": true
     },
     {
       "id": 1356,
@@ -20936,7 +20962,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)"
+      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)",
+      "archived": true
     },
     {
       "id": 1357,
@@ -20951,7 +20978,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)"
+      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)",
+      "archived": true
     },
     {
       "id": 1358,
@@ -24818,6 +24846,426 @@
       "region": "NT",
       "recurring": false,
       "requirements": "Minimum 2-3 years recent mental health inpatient experience. Experience working in a high dependency unit (HDU) with minimal supervision."
+    },
+    {
+      "id": 1609,
+      "facility": "Broken Hill Hospital",
+      "title": "Clinical Nurse Specialist",
+      "ward": "Sexual Health",
+      "location": "Broken Hill, NSW",
+      "band": "CNS2",
+      "fte": 1,
+      "hourlyRate": 28.47,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Certificate in Sexual and Reproductive Health and sexual health accreditation within NSW."
+    },
+    {
+      "id": 1610,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Dialysis",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 26,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Previous experience with Fresenius 5008S dialysis machines."
+    },
+    {
+      "id": 1611,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Oncology",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 2,
+      "hourlyRate": 19.12,
+      "weeks": 26,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy."
+    },
+    {
+      "id": 1612,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Perioperative",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "11/01/2027",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Recent theatre experience in Anaesthetics/PACU."
+    },
+    {
+      "id": 1613,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "ED experience, ALS, triage and resus."
+    },
+    {
+      "id": 1614,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "ICU",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 4,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "14/12/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "ALS and ventilator competent."
+    },
+    {
+      "id": 1615,
+      "facility": "Broken Hill Hospital",
+      "title": "Clinical Nurse Specialist",
+      "ward": "CCOT",
+      "location": "Broken Hill, NSW",
+      "band": "CNS2",
+      "fte": 1,
+      "hourlyRate": 28.47,
+      "weeks": 13,
+      "startDate": "14/12/2026",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "Experience in critical care outreach plus ALS."
+    },
+    {
+      "id": 1616,
+      "facility": "Broken Hill Hospital",
+      "title": "Clinical Nurse Specialist",
+      "ward": "CCOT",
+      "location": "Broken Hill, NSW",
+      "band": "CNS2",
+      "fte": 1,
+      "hourlyRate": 28.47,
+      "weeks": 39,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "Experience in critical care outreach plus ALS."
+    },
+    {
+      "id": 1617,
+      "facility": "Broken Hill Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Surgical",
+      "location": "Broken Hill, NSW",
+      "band": "EN2",
+      "fte": 2,
+      "hourlyRate": 17,
+      "weeks": 13,
+      "startDate": "14/12/2026",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "Acute/aged care experience."
+    },
+    {
+      "id": 1618,
+      "facility": "Broken Hill Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Surgical",
+      "location": "Broken Hill, NSW",
+      "band": "EN2",
+      "fte": 1,
+      "hourlyRate": 17,
+      "weeks": 13,
+      "startDate": "11/01/2027",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "Acute/aged care experience."
+    },
+    {
+      "id": 1619,
+      "facility": "Broken Hill Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Medical",
+      "location": "Broken Hill, NSW",
+      "band": "EN2",
+      "fte": 3,
+      "hourlyRate": 17,
+      "weeks": 13,
+      "startDate": "14/12/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Acute/aged care experience."
+    },
+    {
+      "id": 1620,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Medical",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "04/01/2027",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Recent acute RN experience."
+    },
+    {
+      "id": 1621,
+      "facility": "Broken Hill Hospital",
+      "title": "Mental Health Clinician",
+      "ward": "MERIT",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 43,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Community mental health experience."
+    },
+    {
+      "id": 1622,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "MHAOD Community",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 2,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Previous community mental health experience."
+    },
+    {
+      "id": 1623,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Mental Health Inpatient Unit",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "18/01/2027",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "Recent mental health inpatient experience."
+    },
+    {
+      "id": 1624,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Mental Health Inpatient Unit",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "01/02/2027",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "Recent mental health inpatient experience."
+    },
+    {
+      "id": 1625,
+      "facility": "Ivanhoe Hospital",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Ivanhoe, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Triage, RAN and ALS experience."
+    },
+    {
+      "id": 1626,
+      "facility": "Ivanhoe Hospital",
+      "title": "Midwife",
+      "ward": "Maternity",
+      "location": "Ivanhoe, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 35,
+      "startDate": "04/01/2027",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Previous midwifery experience."
+    },
+    {
+      "id": 1627,
+      "facility": "Menindee Hospital",
+      "title": "Nurse Manager",
+      "ward": "Health Service Management",
+      "location": "Menindee, NSW",
+      "band": "NM3",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Nurse Manager experience, Triage, RAN and ALS experience."
+    },
+    {
+      "id": 1628,
+      "facility": "Menindee Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Acute",
+      "location": "Menindee, NSW",
+      "band": "EN2",
+      "fte": 1,
+      "hourlyRate": 17,
+      "weeks": 13,
+      "startDate": "11/01/2027",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "Recent aged care and acute EN experience."
+    },
+    {
+      "id": 1629,
+      "facility": "Menindee Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Acute",
+      "location": "Menindee, NSW",
+      "band": "EN2",
+      "fte": 1,
+      "hourlyRate": 17,
+      "weeks": 26,
+      "startDate": "11/01/2027",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "Recent aged care and acute EN experience."
+    },
+    {
+      "id": 1630,
+      "facility": "Menindee Hospital",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Menindee, NSW",
+      "band": "RN/M2",
+      "fte": 2,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Triage, RAN, ALS and primary healthcare experience."
+    },
+    {
+      "id": 1631,
+      "facility": "Balranald Hospital",
+      "title": "Nurse Manager",
+      "ward": "Nursing Management",
+      "location": "Balranald, NSW",
+      "band": "NM1",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "A&E, acute, RAN, aged care, ALS, triage, experience working across MPS and previous management experience."
+    },
+    {
+      "id": 1632,
+      "facility": "Balranald Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Generalist",
+      "location": "Balranald, NSW",
+      "band": "EN2",
+      "fte": 1,
+      "hourlyRate": 17,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Recent aged care and acute EN experience."
+    },
+    {
+      "id": 1633,
+      "facility": "Balranald Hospital",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Balranald, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "A&E, acute, RAN, aged care, ALS, triage, working across MPS."
+    },
+    {
+      "id": 1634,
+      "facility": "Wilcannia Hospital",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Wilcannia, NSW",
+      "band": "RN/M2",
+      "fte": 8,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory)."
+    },
+    {
+      "id": 1635,
+      "facility": "Wilcannia Hospital",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Wilcannia, NSW",
+      "band": "RN/M2",
+      "fte": 3,
+      "hourlyRate": 19.12,
+      "weeks": 10,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": true,
+      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory)."
+    },
+    {
+      "id": 1636,
+      "facility": "White Cliffs Hospital",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "White Cliffs, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "23/11/2026",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory)."
     }
   ],
   "contacts": [
@@ -24938,8 +25386,8 @@
       "org": "Far West Local Health District",
       "phone": "(08) 8080 1353",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
-      "jobCount": 29
+      "lastSeen": "2026-12-03",
+      "jobCount": 57
     },
     {
       "email": "ISLHD-DistrictAgencyNursing@health.nsw.gov.au",
@@ -25042,5 +25490,5 @@
       "jobCount": 1
     }
   ],
-  "nextId": 1609
+  "nextId": 1637
 }
