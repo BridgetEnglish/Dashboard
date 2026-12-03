@@ -23822,7 +23822,8 @@
       "startDate": "10/12/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Minimum 2 years' clinical experience in oncology, chemotherapy competency and cannulation skills. Hours Monday to Friday 0800-1630."
+      "requirements": "Minimum 2 years' clinical experience in oncology, chemotherapy competency and cannulation skills. Hours Monday to Friday 0800-1630.",
+      "archived": true
     },
     {
       "id": 1545,
@@ -23837,7 +23838,8 @@
       "startDate": "06/12/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Minimum 2 years' experience in general medical/surgical nursing in an acute setting, with the ability to work across wards."
+      "requirements": "Minimum 2 years' experience in general medical/surgical nursing in an acute setting, with the ability to work across wards.",
+      "archived": true
     },
     {
       "id": 1546,
@@ -23852,7 +23854,8 @@
       "startDate": "",
       "region": "NT",
       "recurring": false,
-      "requirements": "Minimum 2 years' experience in a relevant nursing area, with cannulation/vascular access skills, patient monitoring and emergency response. Assists radiologists in interventional procedures (biopsies, spinal injections). Hours Mon-Fri 0830-1636."
+      "requirements": "Minimum 2 years' experience in a relevant nursing area, with cannulation/vascular access skills, patient monitoring and emergency response. Assists radiologists in interventional procedures (biopsies, spinal injections). Hours Mon-Fri 0830-1636.",
+      "archived": true
     },
     {
       "id": 1547,
@@ -24800,6 +24803,21 @@
       "region": "NT",
       "recurring": false,
       "requirements": "Min 3 years acute ED experience with understanding of remote context, competent in Resus, ALS and Non-Invasive Ventilation, and triage competency (triage certificate required)."
+    },
+    {
+      "id": 1608,
+      "facility": "Alice Springs Hospital",
+      "title": "Mental Health Nurse",
+      "ward": "Mental Health",
+      "location": "Alice Springs, NT",
+      "band": "RN 2.1",
+      "fte": 1,
+      "hourlyRate": 53.5,
+      "weeks": 8,
+      "startDate": "04/01/2027",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Minimum 2-3 years recent mental health inpatient experience. Experience working in a high dependency unit (HDU) with minimal supervision."
     }
   ],
   "contacts": [
@@ -25012,7 +25030,17 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "jobCount": 2
+    },
+    {
+      "email": "Hannah.Smith@nt.gov.au",
+      "name": "Hannah Smith",
+      "role": "Recruitment Coordinator",
+      "org": "Mental Health Alcohol and Other Drugs Central Australia Region",
+      "phone": "08 8951 6585",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "jobCount": 1
     }
   ],
-  "nextId": 1608
+  "nextId": 1609
 }
