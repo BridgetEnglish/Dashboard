@@ -21136,7 +21136,8 @@
       "startDate": "07/12/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "MUST have current NSW WWCC"
+      "requirements": "MUST have current NSW WWCC",
+      "archived": true
     },
     {
       "id": 1370,
@@ -23952,6 +23953,21 @@
       "region": "NSW",
       "recurring": false,
       "requirements": "RN2 and above with emergency department experience, available for all shifts."
+    },
+    {
+      "id": 1555,
+      "facility": "Port Macquarie Base Hospital",
+      "title": "Registered Nurse",
+      "ward": "Perioperative",
+      "location": "Port Macquarie, NSW",
+      "band": "RN/M2",
+      "fte": 3,
+      "hourlyRate": 16.73,
+      "weeks": 6,
+      "startDate": "01/01/2027",
+      "region": "NSW",
+      "recurring": false,
+      "requirements": "Scrub scout experience in theatres; current NSW WWCC essential."
     }
   ],
   "contacts": [
@@ -24102,8 +24118,8 @@
       "org": "Mid North Coast Local Health District",
       "phone": "02 5524 2102",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "jobCount": 1
+      "lastSeen": "2026-12-03",
+      "jobCount": 2
     },
     {
       "email": "Arman.Tomal@nt.gov.au",
@@ -24156,5 +24172,5 @@
       "jobCount": 6
     }
   ],
-  "nextId": 1555
+  "nextId": 1556
 }
