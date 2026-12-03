@@ -20409,7 +20409,8 @@
       "startDate": "20/12/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Min 3 years acute ED experience with remote context understanding, competent in Resus, ALS, Non-Invasive Ventilation, and TRIAGE (certificate required). Diphtheria vaccine within last 5 years mandatory."
+      "requirements": "Min 3 years acute ED experience with remote context understanding, competent in Resus, ALS, Non-Invasive Ventilation, and TRIAGE (certificate required). Diphtheria vaccine within last 5 years mandatory.",
+      "archived": true
     },
     {
       "id": 1322,
@@ -24768,6 +24769,21 @@
       "region": "QLD",
       "recurring": false,
       "requirements": "Queensland Health and CIMHA experience, plus Acute Care and Crisis experience. Must be a Clinical Nurse (NG6) or a Psychologist, Social Worker or Occupational Therapist (HP3), and able to work shifts between 7:00AM and 11:00PM."
+    },
+    {
+      "id": 1606,
+      "facility": "Tennant Creek Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Tennant Creek, NT",
+      "band": "RN 2.1",
+      "fte": 1,
+      "hourlyRate": 53.5,
+      "weeks": 12,
+      "startDate": "",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Min 3 years acute ED experience with understanding of remote context, competent in Resus/ALS and Non-Invasive Ventilation, and triage competency (triage certificate required)."
     }
   ],
   "contacts": [
@@ -24868,8 +24884,8 @@
       "org": "Tennant Creek Hospital",
       "phone": "08 8962 4251",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
-      "jobCount": 1
+      "lastSeen": "2026-12-03",
+      "jobCount": 2
     },
     {
       "email": "RecruitMHAODCAR.health@nt.gov.au",
@@ -24982,5 +24998,5 @@
       "jobCount": 2
     }
   ],
-  "nextId": 1606
+  "nextId": 1607
 }
