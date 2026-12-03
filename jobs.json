@@ -24783,7 +24783,23 @@
       "startDate": "",
       "region": "NT",
       "recurring": false,
-      "requirements": "Min 3 years acute ED experience with understanding of remote context, competent in Resus/ALS and Non-Invasive Ventilation, and triage competency (triage certificate required)."
+      "requirements": "Min 3 years acute ED experience with understanding of remote context, competent in Resus/ALS and Non-Invasive Ventilation, and triage competency (triage certificate required).",
+      "archived": true
+    },
+    {
+      "id": 1607,
+      "facility": "Tennant Creek Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Tennant Creek, NT",
+      "band": "RN 2.1",
+      "fte": 1,
+      "hourlyRate": 53.5,
+      "weeks": 12,
+      "startDate": "",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Min 3 years acute ED experience with understanding of remote context, competent in Resus, ALS and Non-Invasive Ventilation, and triage competency (triage certificate required)."
     }
   ],
   "contacts": [
@@ -24885,7 +24901,7 @@
       "phone": "08 8962 4251",
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-03",
-      "jobCount": 2
+      "jobCount": 3
     },
     {
       "email": "RecruitMHAODCAR.health@nt.gov.au",
@@ -24998,5 +25014,5 @@
       "jobCount": 2
     }
   ],
-  "nextId": 1607
+  "nextId": 1608
 }
