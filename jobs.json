@@ -30192,6 +30192,26 @@
       "priority": false,
       "requirements": "Rural and remote experience with emergency and triage skills, cannulation, immunisation and team leader capability. Current ALS, Advanced Neonatal Resuscitation and PALS; on call is a requirement of the role.",
       "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
+    },
+    {
+      "id": 1721,
+      "facility": "Taroom Hospital",
+      "title": "Registered Nurse",
+      "ward": "General Ward",
+      "location": "Taroom, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 4,
+      "startDate": "14/12/2026",
+      "endDate": "10/01/2027",
+      "region": "QLD",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Rural and remote experience with emergency and triage skills, team leader capability, and willingness to be on call. Current ALS, PALS, Advanced Neonatal Resuscitation, cannulation and immunisation competencies.",
+      "firstParsedDate": "2026-12-14",
       "lastSeenInEmail": "2026-12-14"
     }
   ],
@@ -30417,5 +30437,5 @@
       "jobCount": 1
     }
   ],
-  "nextId": 1721
+  "nextId": 1722
 }
