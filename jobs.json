@@ -30801,7 +30801,8 @@
       "priority": true,
       "requirements": "Min 5 years experience, ALS/PALS, Neonatal Resus first responder, MEC/REC. Desirable: RAN or RIPRN, sexual health, child & maternal, immunisations, manual driver's licence.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1750,
