@@ -24516,7 +24516,8 @@
       "startDate": "11/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable.",
+      "archived": true
     },
     {
       "id": 1581,
@@ -24547,7 +24548,8 @@
       "startDate": "14/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable.",
+      "archived": true
     },
     {
       "id": 1583,
@@ -24562,7 +24564,8 @@
       "startDate": "14/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable.",
+      "archived": true
     },
     {
       "id": 1584,
@@ -24577,7 +24580,8 @@
       "startDate": "15/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable.",
+      "archived": true
     },
     {
       "id": 1585,
@@ -24608,7 +24612,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Renal experience with Fresenius 4008 machines, BLS within last 12 months."
+      "requirements": "Renal experience with Fresenius 4008 machines, BLS within last 12 months.",
+      "archived": true
     },
     {
       "id": 1587,
@@ -24623,7 +24628,8 @@
       "startDate": "24/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable.",
+      "archived": true
     },
     {
       "id": 1588,
@@ -24638,7 +24644,8 @@
       "startDate": "13/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable."
+      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable.",
+      "archived": true
     },
     {
       "id": 1589,
@@ -24653,7 +24660,8 @@
       "startDate": "24/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable."
+      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable.",
+      "archived": true
     },
     {
       "id": 1590,
@@ -24668,7 +24676,8 @@
       "startDate": "31/01/2027",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable."
+      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable.",
+      "archived": true
     },
     {
       "id": 1591,
@@ -24715,7 +24724,8 @@
       "startDate": "21/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable."
+      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable.",
+      "archived": true
     },
     {
       "id": 1594,
@@ -24778,7 +24788,8 @@
       "startDate": "01/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable."
+      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable.",
+      "archived": true
     },
     {
       "id": 1598,
@@ -24809,7 +24820,8 @@
       "startDate": "01/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable."
+      "requirements": "Min 5 years experience, ALS/PALS, neonatal resus first responder, MEC/REC. RAN or RIPRN, sexual health, child & maternal health, immunisations highly desirable.",
+      "archived": true
     },
     {
       "id": 1600,
@@ -24824,7 +24836,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable.",
+      "archived": true
     },
     {
       "id": 1601,
@@ -24839,7 +24852,8 @@
       "startDate": "13/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 3 years MGP experience, ALS, FSEP, CTG, advanced neonatal resus, advanced MEP (or equivalent), recent birthing experience. Epidural competency highly desirable."
+      "requirements": "Min 3 years MGP experience, ALS, FSEP, CTG, advanced neonatal resus, advanced MEP (or equivalent), recent birthing experience. Epidural competency highly desirable.",
+      "archived": true
     },
     {
       "id": 1602,
@@ -24870,7 +24884,8 @@
       "startDate": "13/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Min 3 years midwifery experience, ALS, FSEP, CTG, advanced neonatal resus, advanced MEP (or equivalent), recent birthing experience. Epidural competency highly desirable."
+      "requirements": "Min 3 years midwifery experience, ALS, FSEP, CTG, advanced neonatal resus, advanced MEP (or equivalent), recent birthing experience. Epidural competency highly desirable.",
+      "archived": true
     },
     {
       "id": 1604,
@@ -25700,6 +25715,292 @@
       "recurring": false,
       "requirements": "Remote area nursing experience at N4 level. Start date options: 17/12, 22/12, 30/12.",
       "archived": true
+    },
+    {
+      "id": 1658,
+      "facility": "Lockhart River PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Primary Health Care",
+      "location": "Lockhart River, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 6,
+      "startDate": "11/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+    },
+    {
+      "id": 1659,
+      "facility": "Kowanyama PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Primary Health Care",
+      "location": "Kowanyama, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 4,
+      "startDate": "09/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+    },
+    {
+      "id": 1660,
+      "facility": "Lockhart River PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Primary Health Care",
+      "location": "Lockhart River, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 4,
+      "startDate": "14/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+    },
+    {
+      "id": 1661,
+      "facility": "Pormpuraaw PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Primary Health Care",
+      "location": "Pormpuraaw, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 4,
+      "startDate": "14/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+    },
+    {
+      "id": 1662,
+      "facility": "Aurukun PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Primary Health Care",
+      "location": "Aurukun, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 4,
+      "startDate": "15/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+    },
+    {
+      "id": 1663,
+      "facility": "Aurukun PHCC",
+      "title": "Clinical Nurse Consultant",
+      "ward": "Primary Health Care",
+      "location": "Aurukun, QLD",
+      "band": "CNC 7.1",
+      "fte": 1,
+      "hourlyRate": 84.66,
+      "weeks": 5,
+      "startDate": "09/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years experience, ALS/PALS, Neonatal Resus first responder, MEC/REC. RAN or RIPRN, sexual health, child and maternal, immunisations highly desirable."
+    },
+    {
+      "id": 1664,
+      "facility": "Kowanyama PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Renal",
+      "location": "Kowanyama, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 8,
+      "startDate": "09/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Renal experience with Fresenius 4008 machines, BLS within last 12 months."
+    },
+    {
+      "id": 1665,
+      "facility": "Coen PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Primary Health Care",
+      "location": "Coen, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 4,
+      "startDate": "24/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+    },
+    {
+      "id": 1666,
+      "facility": "Aurukun PHCC",
+      "title": "Clinical Nurse Consultant",
+      "ward": "Primary Health Care",
+      "location": "Aurukun, QLD",
+      "band": "CNC 7.1",
+      "fte": 1,
+      "hourlyRate": 84.66,
+      "weeks": 4,
+      "startDate": "13/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years experience, ALS, PALS, MEC, primary health and first on call experience."
+    },
+    {
+      "id": 1667,
+      "facility": "Aurukun PHCC",
+      "title": "Clinical Nurse Consultant",
+      "ward": "Primary Health Care",
+      "location": "Aurukun, QLD",
+      "band": "CNC 7.1",
+      "fte": 1,
+      "hourlyRate": 84.66,
+      "weeks": 2,
+      "startDate": "24/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years experience, ALS/PALS, Neonatal Resus first responder, MEC/REC. RAN or RIPRN, sexual health, child and maternal, immunisations highly desirable."
+    },
+    {
+      "id": 1668,
+      "facility": "Aurukun PHCC",
+      "title": "Clinical Nurse Consultant",
+      "ward": "Primary Health Care",
+      "location": "Aurukun, QLD",
+      "band": "CNC 7.1",
+      "fte": 1,
+      "hourlyRate": 84.66,
+      "weeks": 3,
+      "startDate": "31/01/2027",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years experience, ALS/PALS, Neonatal Resus first responder, MEC/REC. RAN or RIPRN, sexual health, child and maternal, immunisations highly desirable."
+    },
+    {
+      "id": 1669,
+      "facility": "Hopevale PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Primary Health Care",
+      "location": "Hopevale, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 4,
+      "startDate": "09/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification. MEC/REC highly desirable."
+    },
+    {
+      "id": 1670,
+      "facility": "Aurukun PHCC",
+      "title": "Clinical Nurse Consultant",
+      "ward": "Primary Health Care",
+      "location": "Aurukun, QLD",
+      "band": "CNC 7.1",
+      "fte": 1,
+      "hourlyRate": 84.66,
+      "weeks": 3,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years experience, ALS/PALS, Neonatal Resus first responder, MEC/REC. RAN or RIPRN, sexual health, child and maternal, immunisations highly desirable."
+    },
+    {
+      "id": 1671,
+      "facility": "Cooktown MPHS",
+      "title": "Midwife",
+      "ward": "Midwifery Group Practice",
+      "location": "Cooktown, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 8,
+      "startDate": "09/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Emergent leave cover. Min 3 years MGP experience, ALS, FSEP, CTG, Advanced Neonatal Resus, MEP advanced (or equivalent), recent birthing experience. Epidural competence highly desirable."
+    },
+    {
+      "id": 1672,
+      "facility": "Cooktown MPHS",
+      "title": "Midwife",
+      "ward": "Midwifery Group Practice",
+      "location": "Cooktown, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 4,
+      "startDate": "04/01/2027",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Emergent leave cover. Min 3 years MGP experience, ALS, FSEP, CTG, Advanced Neonatal Resus, MEP advanced (or equivalent), recent birthing experience. Epidural competence highly desirable."
+    },
+    {
+      "id": 1673,
+      "facility": "Kowanyama PHCC",
+      "title": "Clinical Nurse Consultant",
+      "ward": "Primary Health Care",
+      "location": "Kowanyama, QLD",
+      "band": "CNC 7.1",
+      "fte": 1,
+      "hourlyRate": 84.66,
+      "weeks": 4,
+      "startDate": "09/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Min 5 years experience, ALS/PALS, Neonatal Resus first responder, MEC/REC. RAN or RIPRN, sexual health, child and maternal, immunisations highly desirable."
+    },
+    {
+      "id": 1674,
+      "facility": "Pormpuraaw PHCC",
+      "title": "Clinical Nurse Consultant",
+      "ward": "Primary Health Care",
+      "location": "Pormpuraaw, QLD",
+      "band": "CNC 7.1",
+      "fte": 1,
+      "hourlyRate": 84.66,
+      "weeks": 6,
+      "startDate": "09/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Min 5 years experience, ALS/PALS, Neonatal Resus first responder, MEC/REC. RAN or RIPRN, sexual health, child and maternal, immunisations highly desirable."
+    },
+    {
+      "id": 1675,
+      "facility": "Pormpuraaw PHCC",
+      "title": "Clinical Nurse",
+      "ward": "Primary Health Care",
+      "location": "Pormpuraaw, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 8,
+      "startDate": "09/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+    },
+    {
+      "id": 1676,
+      "facility": "Thursday Island Hospital",
+      "title": "Midwife",
+      "ward": "Midwifery Group Practice",
+      "location": "Thursday Island, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 5,
+      "startDate": "29/11/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Min 3 years MGP experience, ALS, FSEP, CTG, Advanced Neonatal Resus, MEP advanced (or equivalent), recent birthing experience. Epidural competence highly desirable.",
+      "archived": true
     }
   ],
   "contacts": [
@@ -25880,8 +26181,8 @@
       "org": "Torres and Cape HHS",
       "phone": "",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-03",
-      "jobCount": 99
+      "lastSeen": "2026-12-14",
+      "jobCount": 118
     },
     {
       "email": "Rachel.Bennion@nt.gov.au",
@@ -25924,5 +26225,5 @@
       "jobCount": 1
     }
   ],
-  "nextId": 1658
+  "nextId": 1677
 }
