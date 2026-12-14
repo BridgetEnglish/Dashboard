@@ -26001,6 +26001,22 @@
       "recurring": false,
       "requirements": "Min 3 years MGP experience, ALS, FSEP, CTG, Advanced Neonatal Resus, MEP advanced (or equivalent), recent birthing experience. Epidural competence highly desirable.",
       "archived": true
+    },
+    {
+      "id": 1677,
+      "facility": "Ali Curung Health Centre",
+      "title": "Remote Area Nurse",
+      "ward": "Remote Primary Health Care",
+      "location": "Ali Curung, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 0,
+      "weeks": -1,
+      "startDate": "",
+      "region": "NT",
+      "recurring": false,
+      "priority": true,
+      "requirements": "Registered Remote Area Nurse (RAN) with remote primary health care experience. AEC form Section 5 certificates must be attached to candidate profiles."
     }
   ],
   "contacts": [
@@ -26161,8 +26177,8 @@
       "org": "Primary & Public Health Care Barkly",
       "phone": "08 8962 4654",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
-      "jobCount": 8
+      "lastSeen": "2026-12-14",
+      "jobCount": 9
     },
     {
       "email": "emily.butterworth@health.qld.gov.au",
@@ -26225,5 +26241,5 @@
       "jobCount": 1
     }
   ],
-  "nextId": 1677
+  "nextId": 1678
 }
