@@ -12717,7 +12717,8 @@
       "startDate": "06/12/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": ""
+      "requirements": "",
+      "archived": true
     },
     {
       "id": 828,
@@ -13241,7 +13242,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Mental Health"
+      "requirements": "Mental Health",
+      "archived": true
     },
     {
       "id": 862,
@@ -13334,7 +13336,8 @@
       "startDate": "30/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Advanced Life Support, aged care experience, cannulation, emergency experience, on-call availability, rural and remote experience, triage skills mandatory"
+      "requirements": "Advanced Life Support, aged care experience, cannulation, emergency experience, on-call availability, rural and remote experience, triage skills mandatory",
+      "archived": true
     },
     {
       "id": 868,
@@ -14258,7 +14261,8 @@
       "startDate": "20/11/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Remote area nursing experience, NT remote health competency desirable"
+      "requirements": "Remote area nursing experience, NT remote health competency desirable",
+      "archived": true
     },
     {
       "id": 926,
@@ -14618,7 +14622,8 @@
       "startDate": "20/11/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Remote area nursing experience required. Must participate in on-call arrangements and maintain essential health services including over public holidays."
+      "requirements": "Remote area nursing experience required. Must participate in on-call arrangements and maintain essential health services including over public holidays.",
+      "archived": true
     },
     {
       "id": 950,
@@ -15397,7 +15402,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, Aged, ALS, triage certified and RAN experience"
+      "requirements": "A&E, Acute, Aged, ALS, triage certified and RAN experience",
+      "archived": true
     },
     {
       "id": 1000,
@@ -15444,7 +15450,8 @@
       "startDate": "02/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Must have Rural and Remote nursing experience, trained in Remote Area Nursing. RIPEN qualifications highly desirable. Must have worked in Qld Health."
+      "requirements": "Must have Rural and Remote nursing experience, trained in Remote Area Nursing. RIPEN qualifications highly desirable. Must have worked in Qld Health.",
+      "archived": true
     },
     {
       "id": 1003,
@@ -15746,7 +15753,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Certificate in Sexual and Reproductive Health and sexual health accreditation within NSW"
+      "requirements": "Certificate in Sexual and Reproductive Health and sexual health accreditation within NSW",
+      "archived": true
     },
     {
       "id": 1022,
@@ -15761,7 +15769,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Previous experience with Fresenius 5008S machines"
+      "requirements": "Previous experience with Fresenius 5008S machines",
+      "archived": true
     },
     {
       "id": 1023,
@@ -15776,7 +15785,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy"
+      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy",
+      "archived": true
     },
     {
       "id": 1024,
@@ -15791,7 +15801,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy"
+      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy",
+      "archived": true
     },
     {
       "id": 1025,
@@ -15821,7 +15832,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "ED, ALS, triage and resus"
+      "requirements": "ED, ALS, triage and resus",
+      "archived": true
     },
     {
       "id": 1027,
@@ -15911,7 +15923,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Experience in critical care outreach plus ALS"
+      "requirements": "Experience in critical care outreach plus ALS",
+      "archived": true
     },
     {
       "id": 1033,
@@ -16031,7 +16044,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Community MH experience"
+      "requirements": "Community MH experience",
+      "archived": true
     },
     {
       "id": 1041,
@@ -16046,7 +16060,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Previous community MH experience"
+      "requirements": "Previous community MH experience",
+      "archived": true
     },
     {
       "id": 1042,
@@ -16061,7 +16076,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Previous community MH experience"
+      "requirements": "Previous community MH experience",
+      "archived": true
     },
     {
       "id": 1043,
@@ -16458,7 +16474,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, Aged, ALS, triage certified and RAN experience"
+      "requirements": "A&E, Acute, Aged, ALS, triage certified and RAN experience",
+      "archived": true
     },
     {
       "id": 1068,
@@ -16760,7 +16777,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Certificate in Sexual and Reproductive Health and sexual health accreditation within NSW"
+      "requirements": "Certificate in Sexual and Reproductive Health and sexual health accreditation within NSW",
+      "archived": true
     },
     {
       "id": 1087,
@@ -16775,7 +16793,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Previous experience with Fresenius 5008S machines"
+      "requirements": "Previous experience with Fresenius 5008S machines",
+      "archived": true
     },
     {
       "id": 1088,
@@ -16790,7 +16809,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy"
+      "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy",
+      "archived": true
     },
     {
       "id": 1089,
@@ -16820,7 +16840,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "ED, ALS, triage and resus"
+      "requirements": "ED, ALS, triage and resus",
+      "archived": true
     },
     {
       "id": 1091,
@@ -16865,7 +16886,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Experience in critical care outreach plus ALS"
+      "requirements": "Experience in critical care outreach plus ALS",
+      "archived": true
     },
     {
       "id": 1094,
@@ -16940,7 +16962,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Community MH experience"
+      "requirements": "Community MH experience",
+      "archived": true
     },
     {
       "id": 1099,
@@ -16955,7 +16978,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Previous community MH experience"
+      "requirements": "Previous community MH experience",
+      "archived": true
     },
     {
       "id": 1100,
@@ -17000,7 +17024,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Triage, RAN, ALS experience"
+      "requirements": "Triage, RAN, ALS experience",
+      "archived": true
     },
     {
       "id": 1103,
@@ -17030,7 +17055,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Nurse Manager experience, Triage, RAN and ALS experience"
+      "requirements": "Nurse Manager experience, Triage, RAN and ALS experience",
+      "archived": true
     },
     {
       "id": 1105,
@@ -17075,7 +17101,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Triage, RAN, ALS, Primary Healthcare experience"
+      "requirements": "Triage, RAN, ALS, Primary Healthcare experience",
+      "archived": true
     },
     {
       "id": 1108,
@@ -17090,7 +17117,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, RAN, Aged, ALS, Triage, working across MPS and previous management experience"
+      "requirements": "A&E, Acute, RAN, Aged, ALS, Triage, working across MPS and previous management experience",
+      "archived": true
     },
     {
       "id": 1109,
@@ -17105,7 +17133,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Recent Aged Care and Acute EN experience"
+      "requirements": "Recent Aged Care and Acute EN experience",
+      "archived": true
     },
     {
       "id": 1110,
@@ -17120,7 +17149,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, RAN, Aged, ALS, Triage, working across MPS"
+      "requirements": "A&E, Acute, RAN, Aged, ALS, Triage, working across MPS",
+      "archived": true
     },
     {
       "id": 1111,
@@ -17135,7 +17165,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)"
+      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)",
+      "archived": true
     },
     {
       "id": 1112,
@@ -17150,7 +17181,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)"
+      "requirements": "A&E, Acute, Aged, ALS, RAN experience (triage experience or certification isn't mandatory)",
+      "archived": true
     },
     {
       "id": 1113,
@@ -17165,7 +17197,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, Aged, ALS, triage certified and RAN experience"
+      "requirements": "A&E, Acute, Aged, ALS, triage certified and RAN experience",
+      "archived": true
     },
     {
       "id": 1114,
@@ -17483,7 +17516,8 @@
       "startDate": "30/11/2026",
       "region": "Other",
       "recurring": false,
-      "requirements": "ALS, Advanced Neonatal Resuscitation, Rural and Remote Experience, Immunisation certification, IPN credential, Child Health certification required."
+      "requirements": "ALS, Advanced Neonatal Resuscitation, Rural and Remote Experience, Immunisation certification, IPN credential, Child Health certification required.",
+      "archived": true
     },
     {
       "id": 1134,
@@ -17926,7 +17960,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Scrub, Scout, On-call skills required"
+      "requirements": "Scrub, Scout, On-call skills required",
+      "archived": true
     },
     {
       "id": 1162,
@@ -17941,7 +17976,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "ALS, Triage, Cannulations, Ventilation skills required"
+      "requirements": "ALS, Triage, Cannulations, Ventilation skills required",
+      "archived": true
     },
     {
       "id": 1163,
@@ -18003,7 +18039,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Endorsed nurse practitioner with acute or ED scope of practice required. In Charge, Cannulation, Scrub, Renal experience, On call, accessing central lines skills required."
+      "requirements": "Endorsed nurse practitioner with acute or ED scope of practice required. In Charge, Cannulation, Scrub, Renal experience, On call, accessing central lines skills required.",
+      "archived": true
     },
     {
       "id": 1167,
@@ -18018,7 +18055,8 @@
       "startDate": "26/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "ALS, Cannulation, Ventilation skills required"
+      "requirements": "ALS, Cannulation, Ventilation skills required",
+      "archived": true
     },
     {
       "id": 1168,
@@ -18033,7 +18071,8 @@
       "startDate": "30/11/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Experience managing TB cases, DOTS and VOTS administration, case load management of 10 active TB cases, contact tracing capability"
+      "requirements": "Experience managing TB cases, DOTS and VOTS administration, case load management of 10 active TB cases, contact tracing capability",
+      "archived": true
     },
     {
       "id": 1169,
@@ -18384,7 +18423,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Registered Nurse Year 2-8, 12 months minimum CAMHS/mental health experience"
+      "requirements": "Registered Nurse Year 2-8, 12 months minimum CAMHS/mental health experience",
+      "archived": true
     },
     {
       "id": 1191,
@@ -18399,7 +18439,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Registered Nurse Year 2-8, 12 months minimum inpatient mental health experience"
+      "requirements": "Registered Nurse Year 2-8, 12 months minimum inpatient mental health experience",
+      "archived": true
     },
     {
       "id": 1192,
@@ -18535,7 +18576,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Registered Nurse Year 2-8, 12 months minimum ED experience"
+      "requirements": "Registered Nurse Year 2-8, 12 months minimum ED experience",
+      "archived": true
     },
     {
       "id": 1201,
@@ -19142,7 +19184,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Registered Midwife with birthing experience. WWCC, ALS certification, two recent references required."
+      "requirements": "Registered Midwife with birthing experience. WWCC, ALS certification, two recent references required.",
+      "archived": true
     },
     {
       "id": 1239,
@@ -19157,7 +19200,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Registered Midwife capable of sole midwife practice. WWCC, ALS certification, two recent references required."
+      "requirements": "Registered Midwife capable of sole midwife practice. WWCC, ALS certification, two recent references required.",
+      "archived": true
     },
     {
       "id": 1240,
@@ -19172,7 +19216,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN with rehabilitation experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "RN with rehabilitation experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1241,
@@ -19187,7 +19232,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "RN with surgical ward experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "RN with surgical ward experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1242,
@@ -19202,7 +19248,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "RN with surgical ward experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "RN with surgical ward experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1243,
@@ -19217,7 +19264,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN with acute and aged care experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "RN with acute and aged care experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1244,
@@ -19247,7 +19295,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN with acute care experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "RN with acute care experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1246,
@@ -19262,7 +19311,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN with aged care experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "RN with aged care experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1247,
@@ -19277,7 +19327,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "RN with acute care experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "RN with acute care experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1248,
@@ -19292,7 +19343,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months renal experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "Min 12 months renal experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1249,
@@ -19307,7 +19359,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months child and adolescent mental health experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "Min 12 months child and adolescent mental health experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1250,
@@ -19322,7 +19375,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months mental health inpatient experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "Min 12 months mental health inpatient experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1251,
@@ -19337,7 +19391,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months mental health drug and alcohol experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "Min 12 months mental health drug and alcohol experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1252,
@@ -19382,7 +19437,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months ED experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "Min 12 months ED experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1255,
@@ -19397,7 +19453,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months ED experience. WWCC, relevant certifications, two recent references required."
+      "requirements": "Min 12 months ED experience. WWCC, relevant certifications, two recent references required.",
+      "archived": true
     },
     {
       "id": 1256,
@@ -19442,7 +19499,8 @@
       "startDate": "07/12/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1259,
@@ -19472,7 +19530,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1261,
@@ -19502,7 +19561,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1263,
@@ -19532,7 +19592,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1265,
@@ -19547,7 +19608,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1266,
@@ -19577,7 +19639,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1268,
@@ -19592,7 +19655,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1269,
@@ -19607,7 +19671,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1270,
@@ -19622,7 +19687,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1271,
@@ -19682,7 +19748,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1275,
@@ -19712,7 +19779,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, Triage cert, comfortable in charge. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1277,
@@ -19727,7 +19795,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1278,
@@ -19787,7 +19856,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1282,
@@ -19817,7 +19887,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1284,
@@ -19832,7 +19903,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1285,
@@ -19847,7 +19919,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1286,
@@ -19862,7 +19935,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1287,
@@ -19877,7 +19951,8 @@
       "startDate": "30/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS."
+      "requirements": "Min 12 months recent ED experience, ALS 2 cert, comfortable in charge, triage experience. Also covers aged care in MPS.",
+      "archived": true
     },
     {
       "id": 1288,
@@ -20380,7 +20455,8 @@
       "startDate": "30/11/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Aged Care experience mandatory. Must participate in resident care and manage designated patient load. AHPRA registration, VPD (Measles/Mumps/Rubella/Hep B/Varicella), Pertussis vaccination within 10 years, NDIS clearance or Aged Care Check, current criminal history check required."
+      "requirements": "Aged Care experience mandatory. Must participate in resident care and manage designated patient load. AHPRA registration, VPD (Measles/Mumps/Rubella/Hep B/Varicella), Pertussis vaccination within 10 years, NDIS clearance or Aged Care Check, current criminal history check required.",
+      "archived": true
     },
     {
       "id": 1320,
@@ -20501,7 +20577,8 @@
       "startDate": "02/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Rural and Remote nursing experience mandatory. RIPEN (Rural and Isolated Practice Registered Nurse) qualifications highly desirable. Must have worked in Qld Health. BLS, ALS, PALS, and Triage training with competency required."
+      "requirements": "Rural and Remote nursing experience mandatory. RIPEN (Rural and Isolated Practice Registered Nurse) qualifications highly desirable. Must have worked in Qld Health. BLS, ALS, PALS, and Triage training with competency required.",
+      "archived": true
     },
     {
       "id": 1328,
@@ -20516,7 +20593,8 @@
       "startDate": "30/11/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Rural and Remote nursing experience mandatory, RIPEN qualification highly desirable, BLS/ALS/PALS and Triage training with competency required. Must be trained in Remote Area Nursing and comfortable with sole DON responsibility, QAS support, and on-call after hours/weekends."
+      "requirements": "Rural and Remote nursing experience mandatory, RIPEN qualification highly desirable, BLS/ALS/PALS and Triage training with competency required. Must be trained in Remote Area Nursing and comfortable with sole DON responsibility, QAS support, and on-call after hours/weekends.",
+      "archived": true
     },
     {
       "id": 1329,
@@ -20995,7 +21073,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, Acute, Aged, ALS, triage certified and RAN experience"
+      "requirements": "A&E, Acute, Aged, ALS, triage certified and RAN experience",
+      "archived": true
     },
     {
       "id": 1359,
@@ -21308,7 +21387,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Advanced Life Support, cannulation, theatre experience (anaesthetics/PACU/recovery, day surgery/endoscopy, scrub/scout), on-call availability required."
+      "requirements": "Advanced Life Support, cannulation, theatre experience (anaesthetics/PACU/recovery, day surgery/endoscopy, scrub/scout), on-call availability required.",
+      "archived": true
     },
     {
       "id": 1379,
@@ -21383,7 +21463,8 @@
       "startDate": "07/12/2026",
       "region": "NT",
       "recurring": true,
-      "requirements": "Remote area nursing experience at management level; participate in on-call arrangements, provide essential health services and maintain routine quality and safety checks."
+      "requirements": "Remote area nursing experience at management level; participate in on-call arrangements, provide essential health services and maintain routine quality and safety checks.",
+      "archived": true
     },
     {
       "id": 1384,
@@ -21548,7 +21629,8 @@
       "startDate": "07/12/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Remote area nursing experience at management level; participate in on-call arrangements, provide essential health services and maintain routine quality and safety checks."
+      "requirements": "Remote area nursing experience at management level; participate in on-call arrangements, provide essential health services and maintain routine quality and safety checks.",
+      "archived": true
     },
     {
       "id": 1395,
@@ -23929,7 +24011,8 @@
       "startDate": "20/11/2026",
       "region": "NT",
       "recurring": false,
-      "requirements": "Position 18578. Urgent Christmas cover; no specific clinical requirements stated."
+      "requirements": "Position 18578. Urgent Christmas cover; no specific clinical requirements stated.",
+      "archived": true
     },
     {
       "id": 1550,
@@ -24601,7 +24684,8 @@
       "startDate": "23/11/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification. MEC/REC highly desirable."
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification. MEC/REC highly desirable.",
+      "archived": true
     },
     {
       "id": 1593,
@@ -24663,7 +24747,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable."
+      "requirements": "Min 5 years acute care experience, ALS, PALS, triage qualification, first on call experience, MEC/REC. Manual driver's licence highly desirable.",
+      "archived": true
     },
     {
       "id": 1597,
@@ -24754,7 +24839,8 @@
       "startDate": "29/11/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Min 3 years MGP experience, ALS, FSEP, CTG, advanced neonatal resus, advanced MEP (or equivalent), recent birthing experience. Epidural competency highly desirable."
+      "requirements": "Min 3 years MGP experience, ALS, FSEP, CTG, advanced neonatal resus, advanced MEP (or equivalent), recent birthing experience. Epidural competency highly desirable.",
+      "archived": true
     },
     {
       "id": 1603,
@@ -24861,7 +24947,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Certificate in Sexual and Reproductive Health and sexual health accreditation within NSW."
+      "requirements": "Certificate in Sexual and Reproductive Health and sexual health accreditation within NSW.",
+      "archived": true
     },
     {
       "id": 1610,
@@ -24921,7 +25008,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "ED experience, ALS, triage and resus."
+      "requirements": "ED experience, ALS, triage and resus.",
+      "archived": true
     },
     {
       "id": 1614,
@@ -25056,7 +25144,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Previous community mental health experience."
+      "requirements": "Previous community mental health experience.",
+      "archived": true
     },
     {
       "id": 1623,
@@ -25101,7 +25190,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Triage, RAN and ALS experience."
+      "requirements": "Triage, RAN and ALS experience.",
+      "archived": true
     },
     {
       "id": 1626,
@@ -25131,7 +25221,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Nurse Manager experience, Triage, RAN and ALS experience."
+      "requirements": "Nurse Manager experience, Triage, RAN and ALS experience.",
+      "archived": true
     },
     {
       "id": 1628,
@@ -25176,7 +25267,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Triage, RAN, ALS and primary healthcare experience."
+      "requirements": "Triage, RAN, ALS and primary healthcare experience.",
+      "archived": true
     },
     {
       "id": 1631,
@@ -25191,7 +25283,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, acute, RAN, aged care, ALS, triage, experience working across MPS and previous management experience."
+      "requirements": "A&E, acute, RAN, aged care, ALS, triage, experience working across MPS and previous management experience.",
+      "archived": true
     },
     {
       "id": 1632,
@@ -25206,7 +25299,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "Recent aged care and acute EN experience."
+      "requirements": "Recent aged care and acute EN experience.",
+      "archived": true
     },
     {
       "id": 1633,
@@ -25221,7 +25315,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, acute, RAN, aged care, ALS, triage, working across MPS."
+      "requirements": "A&E, acute, RAN, aged care, ALS, triage, working across MPS.",
+      "archived": true
     },
     {
       "id": 1634,
@@ -25236,7 +25331,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory)."
+      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory).",
+      "archived": true
     },
     {
       "id": 1635,
@@ -25251,7 +25347,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": true,
-      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory)."
+      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory).",
+      "archived": true
     },
     {
       "id": 1636,
@@ -25266,7 +25363,8 @@
       "startDate": "23/11/2026",
       "region": "NSW",
       "recurring": false,
-      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory)."
+      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory).",
+      "archived": true
     }
   ],
   "contacts": [
