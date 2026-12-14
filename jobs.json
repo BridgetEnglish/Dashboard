@@ -25698,7 +25698,8 @@
       "startDate": "17/12/2025",
       "region": "NT",
       "recurring": false,
-      "requirements": "Remote area nursing experience at N4 level. Start date options: 17/12, 22/12, 30/12."
+      "requirements": "Remote area nursing experience at N4 level. Start date options: 17/12, 22/12, 30/12.",
+      "archived": true
     }
   ],
   "contacts": [
