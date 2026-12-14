@@ -30154,6 +30154,25 @@
       "requirements": "PCIS training must be completed before arriving at clinic.",
       "firstParsedDate": "2026-12-14",
       "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1719,
+      "facility": "Jandowae Hospital",
+      "title": "Registered Nurse",
+      "ward": "Multipurpose Health Service",
+      "location": "Jandowae, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 2,
+      "startDate": "21/12/2026",
+      "endDate": "03/01/2027",
+      "region": "QLD",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Advanced Life Support, advanced neonatal resuscitation, cannulation, triage and aged care skills; emergency and team leader experience; rural and remote experience.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
     }
   ],
   "contacts": [
@@ -30378,5 +30397,5 @@
       "jobCount": 1
     }
   ],
-  "nextId": 1719
+  "nextId": 1720
 }
