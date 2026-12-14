@@ -20251,7 +20251,8 @@
       "startDate": "18/12/2026",
       "region": "QLD",
       "recurring": false,
-      "requirements": "ALS1/ARC, PALS, triage, resuscitation, IV cannulation, emergency and rural nursing experience highly desirable. Driver's licence mandatory."
+      "requirements": "ALS1/ARC, PALS, triage, resuscitation, IV cannulation, emergency and rural nursing experience highly desirable. Driver's licence mandatory.",
+      "archived": true
     },
     {
       "id": 1307,
@@ -22138,7 +22139,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Antenatal, postnatal, labour and birth care experience; works 24/7 roster with dedicated days off. Current AHPRA registration and mandatory training required."
+      "requirements": "Antenatal, postnatal, labour and birth care experience; works 24/7 roster with dedicated days off. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1427,
@@ -22153,7 +22155,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Current AHPRA registration and mandatory training required."
+      "requirements": "Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1428,
@@ -22243,7 +22246,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Midwifery (dual midwifery/neonatal) experience. Current AHPRA registration and mandatory training required."
+      "requirements": "Midwifery (dual midwifery/neonatal) experience. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1434,
@@ -22258,7 +22262,8 @@
       "startDate": "14/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Midwifery (dual midwifery/neonatal) experience. Current AHPRA registration and mandatory training required."
+      "requirements": "Midwifery (dual midwifery/neonatal) experience. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1435,
@@ -22303,7 +22308,8 @@
       "startDate": "04/01/2027",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required."
+      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1438,
@@ -22318,7 +22324,8 @@
       "startDate": "04/01/2027",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required."
+      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1439,
@@ -22333,7 +22340,8 @@
       "startDate": "21/01/2027",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required."
+      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1440,
@@ -22348,7 +22356,8 @@
       "startDate": "15/02/2027",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required."
+      "requirements": "Emergency nursing experience. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1441,
@@ -22363,7 +22372,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": false,
-      "requirements": "Must have team leader skills and advanced skills. Current AHPRA registration and mandatory training required."
+      "requirements": "Must have team leader skills and advanced skills. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1442,
@@ -22378,7 +22388,8 @@
       "startDate": "",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required."
+      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1443,
@@ -22393,7 +22404,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required."
+      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1444,
@@ -22408,7 +22420,8 @@
       "startDate": "07/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required."
+      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1445,
@@ -22423,7 +22436,8 @@
       "startDate": "21/12/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required."
+      "requirements": "Maternity experience, advanced neonatal resuscitation. Current AHPRA registration and mandatory training required.",
+      "archived": true
     },
     {
       "id": 1446,
@@ -25381,6 +25395,231 @@
       "region": "QLD",
       "recurring": false,
       "requirements": "Senior RN (NG5 pay point 5, 6 or 7) with extensive acute, aged care and ED experience. Triage, IVC/cannulation, ALS and PALS required. Dual RN/Paramedic, First Responder or prior ambulance experience required. Queensland Health and rural/remote nursing experience required."
+    },
+    {
+      "id": 1638,
+      "facility": "Baralaba Multipurpose Health Service",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Baralaba, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 4,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "ALS, triage, IV cannulation, rural nursing and aged care experience. PALS highly desirable."
+    },
+    {
+      "id": 1639,
+      "facility": "Biloela Hospital",
+      "title": "Clinical Midwife",
+      "ward": "Maternity",
+      "location": "Biloela, QLD",
+      "band": "CM 6.1.1",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 7,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Maternity experience, advanced neonatal resus, ante/post natal care, birth suite."
+    },
+    {
+      "id": 1640,
+      "facility": "Blackwater Multipurpose Health Service",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Blackwater, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 7,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "ALS, triage, resuscitation, IV cannulation, emergency, medical, aged care and rural nursing experience."
+    },
+    {
+      "id": 1641,
+      "facility": "Blackwater Multipurpose Health Service",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Blackwater, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 2,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "ALS, triage, resuscitation, IV cannulation, emergency, medical, aged care and rural nursing experience."
+    },
+    {
+      "id": 1642,
+      "facility": "Blackwater Multipurpose Health Service",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Blackwater, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 3,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "ALS, triage, resuscitation, IV cannulation, emergency, medical, aged care and rural nursing experience."
+    },
+    {
+      "id": 1643,
+      "facility": "Gladstone Hospital",
+      "title": "Midwife",
+      "ward": "Maternity",
+      "location": "Gladstone, QLD",
+      "band": "RN Grade 5",
+      "fte": 3,
+      "hourlyRate": 52.33,
+      "weeks": 4,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Registered midwife (RM/dual midwife) with maternity experience, advanced neonatal resus, ante/post natal care and birth suite skills."
+    },
+    {
+      "id": 1644,
+      "facility": "Gladstone Hospital",
+      "title": "Clinical Nurse",
+      "ward": "Mental Health",
+      "location": "Gladstone, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 4,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Mental health case management experience."
+    },
+    {
+      "id": 1645,
+      "facility": "Rockhampton Hospital",
+      "title": "Registered Nurse",
+      "ward": "Cardiac",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 6,
+      "hourlyRate": 52.33,
+      "weeks": 3,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Coronary care/cardiac experience, ALS, IV cannulation, medical nursing."
+    },
+    {
+      "id": 1646,
+      "facility": "Rockhampton Hospital",
+      "title": "Clinical Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "CM 6.1.1",
+      "fte": 3,
+      "hourlyRate": 52.33,
+      "weeks": 11,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Team leader skills, maternity, advanced neonatal resus, ante/post natal, IV cannulation and birth suite. Advanced skills and suturing highly desirable."
+    },
+    {
+      "id": 1647,
+      "facility": "Rockhampton Hospital",
+      "title": "Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 5,
+      "hourlyRate": 52.33,
+      "weeks": 11,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Maternity, advanced neonatal resus, ante/post natal, IV cannulation and birth suite skills. RNs with general nursing, clinical assessment and post-op C/S care will be considered."
+    },
+    {
+      "id": 1648,
+      "facility": "Rockhampton Hospital",
+      "title": "Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 4,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Maternity, advanced neonatal resus, ante/post natal, IV cannulation and birth suite skills. RNs with general nursing, clinical assessment and post-op C/S care will be considered."
+    },
+    {
+      "id": 1649,
+      "facility": "Rockhampton Hospital",
+      "title": "Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 10,
+      "startDate": "21/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Maternity, advanced neonatal resus, ante/post natal, IV cannulation and birth suite skills. RNs with general nursing, clinical assessment and post-op C/S care will be considered."
+    },
+    {
+      "id": 1650,
+      "facility": "Rockhampton Hospital",
+      "title": "Midwife",
+      "ward": "Maternity",
+      "location": "Rockhampton, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 9,
+      "startDate": "30/12/2026",
+      "region": "QLD",
+      "recurring": true,
+      "requirements": "Maternity, advanced neonatal resus, ante/post natal, IV cannulation and birth suite skills. RNs with general nursing, clinical assessment and post-op C/S care will be considered."
+    },
+    {
+      "id": 1651,
+      "facility": "Rockhampton Hospital",
+      "title": "Clinical Nurse",
+      "ward": "Mental Health",
+      "location": "Rockhampton, QLD",
+      "band": "CN 6.1.1",
+      "fte": 1,
+      "hourlyRate": 68.27,
+      "weeks": 6,
+      "startDate": "",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "Mental health intake and assessment of consumers referred to Prison Mental Health Services (Forensic Team). Based at Sterling Place, off the hospital campus; transport required."
+    },
+    {
+      "id": 1652,
+      "facility": "Theodore Multipurpose Health Service",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Theodore, QLD",
+      "band": "RN Grade 5",
+      "fte": 1,
+      "hourlyRate": 52.33,
+      "weeks": 3,
+      "startDate": "18/12/2026",
+      "region": "QLD",
+      "recurring": false,
+      "requirements": "ALS or triage, resuscitation, IV cannulation, emergency and rural nursing experience."
     }
   ],
   "contacts": [
@@ -25605,5 +25844,5 @@
       "jobCount": 1
     }
   ],
-  "nextId": 1638
+  "nextId": 1653
 }
