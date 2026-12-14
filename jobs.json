@@ -12383,7 +12383,8 @@
       "startDate": "28/11/2026",
       "region": "QLD",
       "recurring": true,
-      "requirements": "Primary Medical Degree + FACRRM/FRACGP + AST in Anaesthetics OR FANZCA; JCCA or RGA; Fellowship with Full Medicare Billing Rights; Formal ALS course within 3 years; CDP evidence from College on GP training pathway"
+      "requirements": "Primary Medical Degree + FACRRM/FRACGP + AST in Anaesthetics OR FANZCA; JCCA or RGA; Fellowship with Full Medicare Billing Rights; Formal ALS course within 3 years; CDP evidence from College on GP training pathway",
+      "archived": true
     },
     {
       "id": 806,
