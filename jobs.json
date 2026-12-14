@@ -17867,7 +17867,8 @@
       "recurring": false,
       "requirements": "Recent theatre experience in Anaesthetics/PACU",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1026,
@@ -17902,7 +17903,8 @@
       "recurring": true,
       "requirements": "ALS and ventilator competent",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1028,
@@ -17919,7 +17921,8 @@
       "recurring": true,
       "requirements": "ALS and ventilator competent",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1029,
@@ -17936,7 +17939,8 @@
       "recurring": true,
       "requirements": "ALS and ventilator competent",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1030,
@@ -17953,7 +17957,8 @@
       "recurring": true,
       "requirements": "ALS and ventilator competent",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1031,
@@ -17970,7 +17975,8 @@
       "recurring": true,
       "requirements": "Experience in critical care outreach plus ALS",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1032,
@@ -18005,7 +18011,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1034,
@@ -18022,7 +18029,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1035,
@@ -18039,7 +18047,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1036,
@@ -18056,7 +18065,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1037,
@@ -18073,7 +18083,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1038,
@@ -18090,7 +18101,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1039,
@@ -18107,7 +18119,8 @@
       "recurring": false,
       "requirements": "Recent Acute RN Experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1040,
@@ -18178,7 +18191,8 @@
       "recurring": true,
       "requirements": "Recent MH inpatient experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1044,
@@ -18195,7 +18209,8 @@
       "recurring": true,
       "requirements": "Recent MH inpatient experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1045,
@@ -19003,7 +19018,8 @@
       "recurring": false,
       "requirements": "Recent theatre experience in Anaesthetics/PACU",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1090,
@@ -19038,7 +19054,8 @@
       "recurring": false,
       "requirements": "ALS and ventilator competent",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1092,
@@ -19055,7 +19072,8 @@
       "recurring": true,
       "requirements": "Experience in critical care outreach plus ALS",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1093,
@@ -19090,7 +19108,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1095,
@@ -19107,7 +19126,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1096,
@@ -19124,7 +19144,8 @@
       "recurring": false,
       "requirements": "Acute/aged care experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1097,
@@ -19141,7 +19162,8 @@
       "recurring": false,
       "requirements": "Recent Acute RN Experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1098,
@@ -19194,7 +19216,8 @@
       "recurring": true,
       "requirements": "Recent MH inpatient experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1101,
@@ -19211,7 +19234,8 @@
       "recurring": true,
       "requirements": "Recent MH inpatient experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1102,
@@ -19246,7 +19270,8 @@
       "recurring": false,
       "requirements": "Previous midwifery experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1104,
@@ -19281,7 +19306,8 @@
       "recurring": true,
       "requirements": "Recent Aged Care and Acute EN experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1106,
@@ -19298,7 +19324,8 @@
       "recurring": true,
       "requirements": "Recent Aged Care and Acute EN experience",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1107,
@@ -28214,7 +28241,8 @@
       "recurring": false,
       "requirements": "Previous experience with Fresenius 5008S dialysis machines.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1611,
@@ -28231,7 +28259,8 @@
       "recurring": false,
       "requirements": "Recent oncology experience and ability to administer IV chemo/immunotherapy.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1612,
@@ -28248,7 +28277,8 @@
       "recurring": false,
       "requirements": "Recent theatre experience in Anaesthetics/PACU.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1613,
@@ -28283,7 +28313,8 @@
       "recurring": false,
       "requirements": "ALS and ventilator competent.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1615,
@@ -28300,7 +28331,8 @@
       "recurring": true,
       "requirements": "Experience in critical care outreach plus ALS.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1616,
@@ -28317,7 +28349,8 @@
       "recurring": true,
       "requirements": "Experience in critical care outreach plus ALS.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1617,
@@ -28334,7 +28367,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1618,
@@ -28351,7 +28385,8 @@
       "recurring": true,
       "requirements": "Acute/aged care experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1619,
@@ -28368,7 +28403,8 @@
       "recurring": false,
       "requirements": "Acute/aged care experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1620,
@@ -28385,7 +28421,8 @@
       "recurring": false,
       "requirements": "Recent acute RN experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1621,
@@ -28402,7 +28439,8 @@
       "recurring": false,
       "requirements": "Community mental health experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1622,
@@ -28437,7 +28475,8 @@
       "recurring": true,
       "requirements": "Recent mental health inpatient experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1624,
@@ -28454,7 +28493,8 @@
       "recurring": true,
       "requirements": "Recent mental health inpatient experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1625,
@@ -28489,7 +28529,8 @@
       "recurring": false,
       "requirements": "Previous midwifery experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1627,
@@ -28524,7 +28565,8 @@
       "recurring": true,
       "requirements": "Recent aged care and acute EN experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1629,
@@ -28541,7 +28583,8 @@
       "recurring": true,
       "requirements": "Recent aged care and acute EN experience.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1630,
@@ -31130,6 +31173,215 @@
       "requirements": "Remote Area Nurse with remote primary health care experience. Start options 17/12, 22/12 or 30/12.",
       "firstParsedDate": "2026-12-14",
       "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1767,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Oncology",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 6,
+      "startDate": "10/05/2027",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Recent oncology experience and ability to administer IV chemotherapy and immunotherapy.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1768,
+      "facility": "Broken Hill Hospital",
+      "title": "Registered Nurse",
+      "ward": "Emergency Department",
+      "location": "Broken Hill, NSW",
+      "band": "RN/M2",
+      "fte": 4,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "ED experience, ALS, triage and resus skills.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1769,
+      "facility": "Broken Hill Hospital",
+      "title": "Clinical Nurse Specialist",
+      "ward": "ICU - CCOT",
+      "location": "Broken Hill, NSW",
+      "band": "CNS2",
+      "fte": 1,
+      "hourlyRate": 28.47,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Experience in critical care outreach plus ALS.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1770,
+      "facility": "Broken Hill Hospital",
+      "title": "Enrolled Nurse",
+      "ward": "Surgical Ward",
+      "location": "Broken Hill, NSW",
+      "band": "EN2",
+      "fte": 1,
+      "hourlyRate": 17,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Acute or aged care experience.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1771,
+      "facility": "Ivanhoe Health Service",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Ivanhoe, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Triage, RAN and ALS experience.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1772,
+      "facility": "Buronga Health Service",
+      "title": "Midwife",
+      "ward": "Community Midwifery",
+      "location": "Buronga, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 16.73,
+      "weeks": 8,
+      "startDate": "04/01/2027",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Registered Midwife with previous community midwifery experience (or RN with child and family experience).",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1773,
+      "facility": "Menindee Health Service",
+      "title": "Nurse Manager",
+      "ward": "Health Service Manager",
+      "location": "Menindee, NSW",
+      "band": "NM3",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Nurse Manager experience, plus triage, RAN and ALS experience.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1774,
+      "facility": "Menindee Health Service",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Menindee, NSW",
+      "band": "RN/M2",
+      "fte": 3,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "Triage, RAN, ALS and primary healthcare experience.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1775,
+      "facility": "Balranald Health Service",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Balranald, NSW",
+      "band": "RN/M2",
+      "fte": 2,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "A&E, acute, aged care, RAN, ALS and triage experience; able to work across the MPS.",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1776,
+      "facility": "Wilcannia Health Service",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "Wilcannia, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 19.12,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory).",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
+    },
+    {
+      "id": 1777,
+      "facility": "White Cliffs Health Service",
+      "title": "Registered Nurse",
+      "ward": "Generalist",
+      "location": "White Cliffs, NSW",
+      "band": "RN/M2",
+      "fte": 1,
+      "hourlyRate": 16.73,
+      "weeks": 13,
+      "startDate": "",
+      "endDate": "",
+      "region": "NSW",
+      "recurring": false,
+      "priority": false,
+      "requirements": "A&E, acute, aged care, ALS and RAN experience (triage experience or certification not mandatory).",
+      "firstParsedDate": "2026-12-14",
+      "lastSeenInEmail": "2026-12-14"
     }
   ],
   "contacts": [
@@ -31362,7 +31614,17 @@
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "jobCount": 5
+    },
+    {
+      "email": "stephanie.bria@health.nsw.gov.au",
+      "name": "Steph Bria",
+      "role": "Acting Talent Acquisition Support",
+      "org": "Far West Local Health District",
+      "phone": "(08) 8080 2226",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "jobCount": 14
     }
   ],
-  "nextId": 1767
+  "nextId": 1778
 }
