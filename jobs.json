@@ -25620,6 +25620,85 @@
       "region": "QLD",
       "recurring": false,
       "requirements": "ALS or triage, resuscitation, IV cannulation, emergency and rural nursing experience."
+    },
+    {
+      "id": 1653,
+      "facility": "Harts Range Health Centre",
+      "title": "Remote Area Nurse",
+      "ward": "Remote Primary Health Care",
+      "location": "Harts Range, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 4,
+      "startDate": "21/12/2025",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Remote area nursing experience at N4 level. Start date options: 21/12, 24/12, 29/12.",
+      "archived": true
+    },
+    {
+      "id": 1654,
+      "facility": "Apatula Health Centre",
+      "title": "Remote Area Nurse",
+      "ward": "Remote Primary Health Care",
+      "location": "Apatula, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 6,
+      "startDate": "18/12/2025",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Remote area nursing experience at N4 level. Start date options: 18/12, 22/12, 29/12; 4-6 weeks.",
+      "archived": true
+    },
+    {
+      "id": 1655,
+      "facility": "Hermannsburg Health Centre",
+      "title": "Remote Area Nurse",
+      "ward": "Remote Primary Health Care",
+      "location": "Hermannsburg, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 6,
+      "startDate": "17/12/2025",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Remote area nursing experience at N4 level. Start date options: 17/12, 21/12, 29/12; 4-6 weeks.",
+      "archived": true
+    },
+    {
+      "id": 1656,
+      "facility": "Laramba Health Centre",
+      "title": "Remote Area Nurse",
+      "ward": "Remote Primary Health Care",
+      "location": "Laramba, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 6,
+      "startDate": "21/12/2025",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Remote area nursing experience at N4 or N5 level. Start date options: 21/12, 30/12, 04/01/2026; 4-6 weeks.",
+      "archived": true
+    },
+    {
+      "id": 1657,
+      "facility": "Ti Tree Health Centre",
+      "title": "Remote Area Nurse",
+      "ward": "Remote Primary Health Care",
+      "location": "Ti Tree, NT",
+      "band": "RN 4.1",
+      "fte": 1,
+      "hourlyRate": 82.05,
+      "weeks": 4,
+      "startDate": "17/12/2025",
+      "region": "NT",
+      "recurring": false,
+      "requirements": "Remote area nursing experience at N4 level. Start date options: 17/12, 22/12, 30/12."
     }
   ],
   "contacts": [
@@ -25688,10 +25767,10 @@
       "name": "Wing Fan",
       "role": "Recruitment Officer",
       "org": "Primary Health Care Central Australia, NT Health",
-      "phone": "",
+      "phone": "08 89518122",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
-      "jobCount": 2
+      "lastSeen": "2026-12-14",
+      "jobCount": 7
     },
     {
       "email": "CQHHS_NMWU@health.qld.gov.au",
@@ -25844,5 +25923,5 @@
       "jobCount": 1
     }
   ],
-  "nextId": 1653
+  "nextId": 1658
 }
