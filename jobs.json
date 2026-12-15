@@ -16607,7 +16607,8 @@
       "recurring": true,
       "requirements": "Remote area nursing experience required. Must participate in on-call arrangements and maintain essential health services including over public holidays.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 955,
@@ -24278,7 +24279,8 @@
       "recurring": true,
       "requirements": "Remote area nursing experience; participate in on-call arrangements, provide essential health services and maintain routine quality and safety checks.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1385,
@@ -29571,7 +29573,8 @@
       "priority": false,
       "requirements": "PCIS training must be completed before arriving at clinic.",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 1684,
