@@ -16197,7 +16197,8 @@
       "recurring": true,
       "requirements": "Remote area nursing experience, NT remote health competency desirable",
       "firstParsedDate": "2026-12-14",
-      "lastSeenInEmail": "2026-12-14"
+      "lastSeenInEmail": "2026-12-14",
+      "archived": true
     },
     {
       "id": 931,
